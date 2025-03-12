@@ -6,8 +6,8 @@
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur)
 - [Kravspecifikation](Dokument/Kravspecifikation)
-- [Projektplan](/Dokument/Projektplan) (frivillig)
-- [Risklista](/Dokument/Risklista) (frivillig)
+- [Projektplan](/Dokument/Projektplan) 
+- [Risklista](/Dokument/Risklista)
 - [Ordlista](/Dokument/Ordlista) (frivillig)
 
 #### Testning
@@ -24,7 +24,6 @@
 
 ### Applikationen
 - [Källkod](Källkod)
-- [Körbar version av applikationen](Körbar) (frivillig)
-- [Demonstrationsfilm](Demonstrationsfilm)
+- [Körbar version av applikationen](Körbar)
 
 _Editera denna meny genom att klicka på "[Edit siderbar](_sidebar/edit)"_
