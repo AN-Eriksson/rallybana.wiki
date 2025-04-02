@@ -4,10 +4,10 @@
 |              |                                          |
 |--------------|------------------------------------------|
 | Namn         | Andreas Eriksson                                 |
-| Användarnamn | en999zz                                  |
-| Studieform   | Campus eller Distans                     |
-| Projektnamn  | Studenträkning                            |
-| Tekniker     | React, Nginx, Node.js, Express, HTML/CSS |
+| Användarnamn | ae225ak                                  |
+| Studieform   | Distans                     |
+| Projektnamn  | Banbyggaren                            |
+| Tekniker     | Nginx, Node.js, Express, MongoDB, HTML, Tailwind CSS |
 
 ## Bakgrund och problembeskrivning
 
