@@ -37,7 +37,9 @@ Det finns idag flera sätt som banor kan skapas på:
 
 1. Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt.
 2. Användare kan spara skapade banor i ett personligt bibliotek.
-3. Användare kan exportera sina skapade banor i ett lämpligt format
+3. Användare kan exportera banor i PDF-format.
+3. Användare kan exportera banor i tabellformat.
+4. Applikationen innehåller ett standardbibliotek med de skyltar som används.
 
 ## Teknik
 
