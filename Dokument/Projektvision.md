@@ -35,7 +35,9 @@ Det finns idag flera sätt som banor kan skapas på:
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
-Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detaljerna kommer snarare i kravspecifikationen. 
+1. Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt.
+2. Användare kan spara skapade banor i ett personligt bibliotek.
+3. Användare kan exportera sina skapade banor i ett lämpligt format
 
 ## Teknik
 
