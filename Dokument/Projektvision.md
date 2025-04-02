@@ -3,7 +3,7 @@
  
 |              |                                          |
 |--------------|------------------------------------------|
-| Namn         | Ellen Nu                                 |
+| Namn         | Andreas Eriksson                                 |
 | Användarnamn | en999zz                                  |
 | Studieform   | Campus eller Distans                     |
 | Projektnamn  | Studenträkning                            |
