@@ -7,7 +7,7 @@
 | Användarnamn | ae225ak                                  |
 | Studieform   | Distans                     |
 | Projektnamn  | Banbyggaren                            |
-| Tekniker     | Nginx, Node, Express, MongoDB, HTML, Tailwind CSS |
+| Tekniker     | Nginx, Node, Express, MongoDB, HTML, Tailwind CSS, PWA |
 
 ## Bakgrund och problembeskrivning
 
@@ -38,13 +38,14 @@ Det finns idag flera olika metoder som används för att skapa banor:
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
-1. Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt. Skyltarna som finns tillgängliga i standardbiblioteket är de vanligt förekommande skyltarna vid tävlingar i Sverige.
-2. Användare kan spara skapade banor i ett personligt bibliotek. De sparade banorna kan sedan exporteras i PDF-format för att kunna skriva ut och ta med till träning eller tävling. Utskriften ska innehålla både bankartan i grafiskt format och som en tabell.
+-  Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt. Skyltarna som finns tillgängliga i standardbiblioteket är de vanligt förekommande skyltarna vid tävlingar i Sverige.
+-  Användare kan spara skapade banor i ett personligt bibliotek. De sparade banorna kan sedan exporteras i PDF-format för att kunna skriva ut och ta med till träning eller tävling. Utskriften ska innehålla både bankartan i grafiskt format och som en tabell.
 
 
 ## Teknik
 
-Nginx används som reverse proxy.  
-Node.js med ramverket Express för den delen av applikationen som körs på serversidan.  
-MongoDB används för att lagra banor och användarinformation.  
-Applikationens gränssnitt byggs med HTML, JavaScript och CSS (Tailwind).  
+- Nginx används som reverse proxy.  
+- Node.js med ramverket Express för den delen av applikationen som körs på - serversidan.  
+- MongoDB används för att lagra banor och användarinformation.  
+- Applikationens gränssnitt byggs med HTML, JavaScript och CSS (Tailwind).
+- Applikationen kan installeras (PWA).
