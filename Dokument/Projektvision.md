@@ -13,9 +13,9 @@
 
 Rallylydnad är en hundsport där föraren går med sin hund längs en förplanerad bana och utför moment vid ett flertal skyltar utplacerade längs banan.
 
-Applikationen ska ge användaren ett grafiskt gränssnitt för att skapa nya eller redigera befintliga banor genom att skyltar på ett enkelt sätt placeras ut på en bankarta.
+Syftet med applikationen är att förenkla och effektivisera processen för att skapa och hantera banor inom rallylydnad. Målet är att leverera ett användarvänligt verktyg som sparar tid och minskar risken för fel vid banplanering.
 
-Användare ska kunna spara, redigera och exportera sina skapade banor som samlas i användarens banbibliotek.
+Applikationen ska ge användaren ett grafiskt gränssnitt för att skapa nya eller redigera befintliga banor genom att skyltar på ett enkelt sätt placeras ut på en bankarta.
 
 ## Användar/mål-grupper
 
@@ -25,25 +25,26 @@ Applikationen kan också användas av uttövare av sporten på hobbynivå som be
 
 ## Marknad
 
-**Beskriv konkurrerande och liknande system**. Vad gör dessa unika, vilka svagheter respektive styrkor har de, vilken målgrupp vänder de sig till? Försök att tänka brett och generellt (det kanske inte finns något annat system som är exakt samma som det du tänker göra); t.ex. hur löser användarna det problem du tänkt lösa i dagsläget?
+Det finns idag flera olika metoder som används för att skapa banor:
 
-Det finns idag flera sätt som banor kan skapas på:
 
-1. Manuellt skapande av banor i Excel där bilder på skyltarna placeras på en bankarta.
-2. Mobil applikation för iOS.
-3. 
+### Excel
+- **Styrkor:** Flexibelt och tillgängligt för många användare.
+- **Svagheter:** Kräver manuellt arbete och är inte optimerat för banplanering.
+
+### Mobilapplikation för iOS
+- **Styrkor:** Mobilitet och enkelhet.
+- **Svagheter:** Begränsad till iOS-användare och kostar pengar.
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
-1. Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt.
-2. Användare kan spara skapade banor i ett personligt bibliotek.
-3. Användare kan exportera banor i PDF-format.
-3. Användare kan exportera banor i tabellformat.
-4. Applikationen innehåller ett standardbibliotek med de skyltar som används.
+1. Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt. Skyltarna som finns tillgängliga i standardbiblioteket är de vanligt förekommande skyltarna vid tävlingar i Sverige.
+2. Användare kan spara skapade banor i ett personligt bibliotek. De sparade banorna kan sedan exporteras i PDF-format för att kunna skriva ut och ta med till träning eller tävling. Utskriften ska innehålla både bankartan i grafiskt format och som en tabell.
+
 
 ## Teknik
 
 Nginx används som reverse proxy.  
 Node.js med ramverket Express för den delen av applikationen som körs på serversidan.  
 MongoDB används för att lagra banor och användarinformation.  
-Applikationens gränssnitt byggs med HTML, JavaScript och CSS(Tailwind).  
+Applikationens gränssnitt byggs med HTML, JavaScript och CSS (Tailwind).  
