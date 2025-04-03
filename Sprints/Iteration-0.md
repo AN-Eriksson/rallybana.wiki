@@ -1,4 +1,4 @@
->En iterationsplan (sprint backlog) är en detaljerad plan för en iteration; i detta fall en vecka. Den upprättas med utgångspunkt från t.ex. risklistan, kravspecifikation, vision, testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndown chart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och ”burndown chart” skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
+<!-- >En iterationsplan (sprint backlog) är en detaljerad plan för en iteration; i detta fall en vecka. Den upprättas med utgångspunkt från t.ex. risklistan, kravspecifikation, vision, testrapport och återkoppling från kund/slutanvändare. Denna plan uppdateras och skattas kontinuerligt under iterationen/sprinten. En grafisk status (burndown chart) kan göras om det tillför någon intressant information. Då iterationsplanen och framför allt tidsskattningar och ”burndown chart” skall hållas uppdaterade kontinuerligt så är det ganska smidigt att antingen dela iterationsplanen i två dokument (ett för text och ett kalkylark) eller bara ha det i ett kalkylark. Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!!
 >
 >Din sprint backlog bör innehålla:
 >
@@ -24,4 +24,25 @@ Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog d
 | …                                                  | …                     | …                                 | …           | …           |
 |                                                    |                       | Summa                             | 18          | 21          |
 |                                                    |                       | Tid sedan föregående iteration    |             | 46          |
-|                                                    |                       | Tid totalt i projektet            |             | 67          |
+|                                                    |                       | Tid totalt i projektet            |             | 67          | -->
+
+**Sprint backlog v0**
+
+**Analys av föregående iteration.**
+
+
+#### Tidsrapport
+
+| Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
+|----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
+| Delta vid kursintroduktion                         |                       |                                   | 3           | 3           |
+| Läs kapitel 1-3 i kurslitteraturen                 |                       |                                   | 6           |             |
+| Se youtubevideo om vision                          |                       |                                   | 0.5         | 0.5         |
+| Läs post-mortems från tidigare studenter           |                       |                                   | 1           | 1           |
+| Undersök marknaden / liknande applikationer        |                       |                                   | 6           | 4           |
+| Ta fram utkast på projektvision                    |                       |                                   | 10          |             |
+| Grupparbete                                        |                       |                                   | 3           |             |
+|                                                    |                       |                                   |             |             |
+|                                                    |                       | Summa                             | 29.5        |             |
+|                                                    |                       | Tid sedan föregående iteration    |             |             |
+|                                                    |                       | Tid totalt i projektet            |             |             |
