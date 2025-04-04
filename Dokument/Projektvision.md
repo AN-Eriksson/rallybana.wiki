@@ -45,7 +45,7 @@ Det finns idag flera olika metoder som används för att skapa banor:
 ## Teknik
 
 - Nginx används som reverse proxy.  
-- Node.js med ramverket Express för den delen av applikationen som körs på - serversidan.  
+- Node.js med ramverket Express för den delen av applikationen som körs på serversidan.  
 - MongoDB används för att lagra banor och användarinformation.  
 - Applikationens gränssnitt byggs med HTML, JavaScript och CSS (Tailwind).
 - Applikationen kan installeras (PWA).
