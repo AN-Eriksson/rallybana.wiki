@@ -40,17 +40,18 @@ Under arbetet med visionen undersöktes vilka lösningar på problemet som finns
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Läs information och planering v2                   |                       |                                   | 2           |             |
 | Läs kapitel 4, 8, 23 i kurslitteraturen, sammanfatta|                      |                                  | 8           |            |
-| Läs om krav och testning på Coursepress             |                      |                                  | 2            |              |
+| Standupmöte med grupp och examinator                |                      |                                  | 1            | 1
+| Läs om krav och testning på Coursepress             |                      |                                  | 2            | 1            |
 | Färdigställ vision                                  |                       |                                 | 2            |              |
 | Se youtubevideos om kravhantering, sammanfatta      |                        |                                | 3         |          |
 | Påbörja product backlog                            |                       |                                   | 2           |            |
 | Utforma risklista                                   |                       |                                   | 2           |            |
 | Undersök tänkta teknikers lämplighet och möjliga alternativ|                 |                                   | 6            |            |
-| Diskussion med kund kring funktionalitet            |                       |                                   | 2            |            |
+| Diskussion med kund kring funktionalitet och krav på MVP            |                       |                                   | 2            |            |
 | Skapa sprint backlog för nästa iteration            |                       |                                   | 6           |           |
 | Planera nästa veckas arbete utifrån tillgänglig tid och sprint backlog     |                       |           | 5          |            |
 | Grupparbete                                        |                       |                                   | 4           |            |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 40         |         |
+|                                                    |                       | Summa                             | 41         |         |
 |                                                    |                       | Tid sedan föregående iteration    |             |             |
 |                                                    |                       | Tid totalt i projektet            | 31.5        |         |
