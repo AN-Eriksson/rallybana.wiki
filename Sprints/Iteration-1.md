@@ -26,7 +26,7 @@ Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog d
 |                                                    |                       | Tid sedan föregående iteration    |             | 46          |
 |                                                    |                       | Tid totalt i projektet            |             | 67          | -->
 
-**Sprint backlog v1 (v16)**
+**Sprint backlog v1 (v15)**
 
 **Analys av föregående iteration.**
 
