@@ -40,6 +40,8 @@ Under arbetet med visionen undersöktes vilka lösningar på problemet som finns
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Läs information och planering v2                   |                       |                                   | 2           |             |
 | Läs kapitel 4, 8, 23 i kurslitteraturen, sammanfatta|                      |                                  | 8           |            |
+| Läs om krav och testning på Coursepress             |                      |                                  | 2            |              |
+| Färdigställ vision                                  |                       |                                 | 2            |              |
 | Se youtubevideos om kravhantering, sammanfatta      |                        |                                | 3         |          |
 | Påbörja product backlog                            |                       |                                   | 2           |            |
 | Utforma risklista                                   |                       |                                   | 2           |            |
@@ -49,6 +51,6 @@ Under arbetet med visionen undersöktes vilka lösningar på problemet som finns
 | Planera nästa veckas arbete utifrån tillgänglig tid och sprint backlog     |                       |           | 5          |            |
 | Grupparbete                                        |                       |                                   | 4           |            |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 36         |         |
+|                                                    |                       | Summa                             | 40         |         |
 |                                                    |                       | Tid sedan föregående iteration    |             |             |
 |                                                    |                       | Tid totalt i projektet            | 31.5        |         |
