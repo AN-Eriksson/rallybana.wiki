@@ -1,5 +1,5 @@
 
-# Title
+# Banbyggaren
  
 |              |                                          |
 |--------------|------------------------------------------|
@@ -7,7 +7,7 @@
 | Användarnamn | ae225ak                                  |
 | Studieform   | Distans                     |
 | Projektnamn  | Banbyggaren                            |
-| Tekniker     | Nginx, Node, Express, MongoDB, HTML, Tailwind CSS, PWA |
+| Tekniker     | Nginx, Node.js, Express.js, MongoDB, HTML, Tailwind CSS, PWA |
 
 ## Bakgrund och problembeskrivning
 
@@ -21,12 +21,11 @@ Applikationen ska ge användaren ett grafiskt gränssnitt för att skapa nya ell
 
 Den tänkta användaren är en domare i rallylydnad som behöver ett smidigt verktyg för att skapa och hålla reda på banor i samband med tävlingar.
 
-Applikationen kan också användas av uttövare av sporten på hobbynivå som behöver skapa banor i träningssyfte.
+Applikationen kan också användas av utövare av sporten på hobbynivå som behöver skapa banor i träningssyfte.
 
 ## Marknad
 
 Det finns idag flera olika metoder som används för att skapa banor:
-
 
 ### Excel
 - **Styrkor:** Flexibelt och tillgängligt för många användare.
@@ -39,12 +38,15 @@ Det finns idag flera olika metoder som används för att skapa banor:
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
 -  Användare kan skapa en ny bana eller redigera en befintlig genom att placera ut skyltar på en bankarta i ett grafiskt gränssnitt. Skyltarna som finns tillgängliga i standardbiblioteket är de vanligt förekommande skyltarna vid tävlingar i Sverige.
--  Användare kan spara skapade banor i ett personligt bibliotek. De sparade banorna kan sedan exporteras i PDF-format för att kunna skriva ut och ta med till träning eller tävling. Utskriften ska innehålla både bankartan i grafiskt format och som en tabell.
+
+-  Användare kan spara skapade banor i ett personligt bibliotek. 
+
+- De sparade banorna kan exporteras i PDF-format för att kunna skriva ut och ta med till träning eller tävling. Utskriften ska innehålla både bankartan i grafiskt format och som en tabell.
 
 
 ## Teknik
 
-- Nginx används som reverse proxy.  
+- Nginx används som reverse proxy på servern.  
 - Node.js med ramverket Express för den delen av applikationen som körs på serversidan.  
 - MongoDB används för att lagra banor och användarinformation.  
 - Applikationens gränssnitt byggs med HTML, JavaScript och CSS (Tailwind).
