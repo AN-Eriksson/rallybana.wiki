@@ -42,7 +42,7 @@
 - **Sannolikhet:** 
 - **Konsekvens:** 
 - **Prioritet:** 
-- **Bevakningsstrategi:** Testa PDF-generering tidigt i projektet.
+- **Bevakningsstrategi:** Läsa in mig på vilka möjligheter som finns och testa PDF-generering tidigt i projektet.
 - **Konsekvensstrategi:** Ha en fallback-lösning, t.ex. exportera som bild.
 - **Sannolikhetsstrategi:** Använda etablerade bibliotek som t.ex. jsPDF.
 
