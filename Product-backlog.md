@@ -39,8 +39,15 @@ Generella krav på krav är:
 - **Prioritet:** Hög  
 - **Beroenden:** -  
 - **Testfall:** [Test1]  
-- **Beskrivning:** Användaren ska kunna skapa en ny bana genom att placera ut skyltar på en karta. Skyltarna ska kunna flyttas och tas bort.  
+- **Beskrivning:** Användaren ska kunna skapa en ny bana genom att placera ut skyltar på en karta. Skyltarna ska kunna flyttas och tas bort.
 
+#### Delkrav
+1. **KR1.1:** Användaren ska kunna utgå från en tom karta.  
+2. **KR1.2:** Användaren ska kunna dra och släppa skyltar på kartan från ett skyltbibliotek.  
+3. **KR1.3:** Användaren ska kunna flytta redan placerade skyltar.
+4. **KR1.4:** Användaren ska kunna rotera redan placerade skyltar.
+5. **KR1.5:** Användaren ska kunna ta bort skyltar från kartan.
+6. **KR1.6:** Användaren ska kunna ordningsnumrera redan placerade skyltar.
 ---
 
 ### KR2: Spara bana
@@ -49,7 +56,12 @@ Generella krav på krav är:
 - **Prioritet:** Hög  
 - **Beroenden:** KR1  
 - **Testfall:** [Test2]  
-- **Beskrivning:** Användaren ska kunna spara en skapad bana i sitt personliga bibliotek för senare användning.  
+- **Beskrivning:** Användaren ska kunna spara en skapad bana i sitt personliga bibliotek för senare användning.
+
+#### Delkrav
+1. **KR2.1:** Användaren ska kunna ge banan ett namn innan den sparas.  
+2. **KR2.2:** Systemet ska validera att namnet är unikt för användaren.  
+3. **KR2.3:** Systemet ska spara banans layout och tillhörande metadata i databasen. 
 
 ---
 
@@ -59,7 +71,12 @@ Generella krav på krav är:
 - **Prioritet:** Medel  
 - **Beroenden:** KR2  
 - **Testfall:** [Test3]  
-- **Beskrivning:** Användaren ska kunna exportera en sparad bana som en PDF-fil som innehåller både kartan och en tabell med detaljer.  
+- **Beskrivning:** Användaren ska kunna exportera en sparad bana som en PDF-fil som innehåller både kartan och en tabell med detaljer.
+
+#### Delkrav
+1. **KR3.1:** Systemet ska generera en PDF med en visuell representation av banan.  
+2. **KR3.2:** PDF-filen ska innehålla en tabell med alla skyltar och deras nummer.  
+3. **KR3.3:** Användaren ska kunna ladda ner PDF-filen till sin enhet.  
 
 ---
 
@@ -69,7 +86,12 @@ Generella krav på krav är:
 - **Prioritet:** Låg  
 - **Beroenden:** -  
 - **Testfall:** [Test4]  
-- **Beskrivning:** Applikationen ska vara responsiv och fungera på olika enheter, inklusive datorer, surfplattor och mobiler.  
+- **Beskrivning:** Applikationen ska vara responsiv och fungera på olika enheter, inklusive datorer, surfplattor och mobiler.
+
+#### Delkrav
+1. **KR4.1:** Gränssnittet ska anpassa sig till olika skärmstorlekar.  
+2. **KR4.2:** Alla funktioner ska vara tillgängliga på både mobil och dator.  
+3. **KR4.3:** Systemet ska använda en mobilvänlig navigationsmeny.  
 
 ---
 
@@ -79,7 +101,12 @@ Generella krav på krav är:
 - **Prioritet:** Låg  
 - **Beroenden:** -  
 - **Testfall:** [Test5]  
-- **Beskrivning:** Användaren ska kunna logga in och ut från applikationen med hjälp av ett användarnamn och lösenord.  
+- **Beskrivning:** Användaren ska kunna logga in och ut från applikationen med hjälp av ett användarnamn och lösenord.
+
+#### Delkrav
+1. **KR5.1:** Användaren ska kunna registrera ett konto med användarnamn, e-post och lösenord.  
+2. **KR5.2:** Systemet ska validera inloggningsuppgifter mot databasen.  
+3. **KR5.3:** Användaren ska kunna logga ut från applikationen.
 
 ---
 
@@ -89,7 +116,12 @@ Generella krav på krav är:
 - **Prioritet:** Låg  
 - **Beroenden:** -  
 - **Testfall:** [Test6]  
-- **Beskrivning:** Användare ska kunna installera applikationen.  
+- **Beskrivning:** Användare ska kunna installera applikationen.
+
+#### Delkrav
+1. **KR6.1:** Webbläsaren ska visa en installationsprompt för PWA.  
+2. **KR6.2:** Applikationen ska kunna installeras på användarens enhet.  
+3. **KR6.3:** Applikationen ska fungera offline efter installation.
 
 ---
 
