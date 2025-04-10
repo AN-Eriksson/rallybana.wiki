@@ -1,134 +1,190 @@
-<!-- Product backlog (Kravspecifikationen) kan vara ett eller flera dokument beroende på projektets behov.
-Syftet med detta är att tydligt visa vad systemet skall göra för att uppfylla baskraven i visionen. På detta sätt kan din product backlog ses som en detaljering av baskraven, kraven skall vara såpass detaljerade att de går att implementera och testa. Dokumenten arbetas med och uppdateras löpande under projektets gång. Kraven skall vara i prioritetsordning baserat på värde för produkten.
-
-Att dokumentera och hantera krav är mycket svårt och det finns många metoder för detta. En teknik för kravdokumentation som blivit populär i framförallt interaktiva system är Use Cases och User Stories. Andra sätt är enkla listor med “Systemet skall”, tabeller och tillståndsmaskiner kan vara bra för regelbaserade system.
-
-Det är viktigt att ni väljer de tekniker som krävs för ert projekt. 
-
-Generella krav på krav är:
-* Unikt id
-* Tydligt förklarande namn
-* Typ/klassificering: (enligt någon modell t.ex. Projektkrav, Kvalitetskrav, Funktionellt krav, FURPS+)
-* Status (implementerat, testat, ogiltigt, …)
-* Tydlig beskrivning av kravet som går att förstå
-* Testbart, ni måste kunna testa kravet hur skall det gå till, referens till testfall
-* Icke motsägelsefullt, två krav får inte säga emot varandra.
-* Prioritet
-* Beroenden till andra krav -->
-
-# Product Backlog
+# Product Backlog (User Stories)
 
 ## Kravlista
 
-| ID   | Namn                          | Typ              | Status       | Prioritet | Beroenden | Testfall | Beskrivning                                                                 |
-|------|-------------------------------|------------------|--------------|-----------|-----------|----------|-----------------------------------------------------------------------------|
-| KR1  | Skapa ny bana                 | Funktionellt     | Ej påbörjat  | Hög       | -         | [Test1]  | Användaren ska kunna skapa en ny bana genom att placera ut skyltar på kartan. |
-| KR2  | Spara bana                    | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test2]  | Användaren ska kunna spara en skapad bana i sitt personliga bibliotek.       |
-| KR3  | Exportera bana som PDF        | Funktionellt     | Ej påbörjat  | Medel     | KR2       | [Test3]  | Användaren ska kunna exportera en sparad bana som en PDF-fil.                |
-| KR4  | Responsivt gränssnitt         | Kvalitetskrav    | Ej påbörjat  | Låg       | -         | [Test4]  | Applikationen ska fungera på både dator och mobil.                           |
-| KR5  | Autentisering av användare    | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test5]  | Användaren ska kunna logga in och ut från applikationen.                     |
-| KR6  | Installation av PWA           | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test6]  | Användare ska kunna installera applikationen.                                |
+| ID       | Namn                          | Typ              | Status       | Prioritet | Beroenden | Testfall                | Beskrivning                                                                 |
+|----------|-------------------------------|------------------|--------------|-----------|-----------|-------------------------|-----------------------------------------------------------------------------|
+| KR1      | Skapa ny bana                 | Funktionellt     | Ej påbörjat  | Hög       | -         | [Test1.1] - [Test1.6]   | Som användare vill jag kunna skapa en ny bana genom att placera ut skyltar. |
+| KR1.1    | Börja med en tom karta        | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.1]               | Som användare vill jag kunna börja med en tom karta.                        |
+| KR1.2    | Dra och släppa skyltar        | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.2]               | Som användare vill jag kunna dra och släppa skyltar från ett bibliotek.     |
+| KR1.3    | Flytta skyltar                | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.3]               | Som användare vill jag kunna flytta redan placerade skyltar.                |
+| KR1.4    | Rotera skyltar                | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.4]               | Som användare vill jag kunna rotera skyltar på kartan.                      |
+| KR1.5    | Ta bort skyltar               | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.5]               | Som användare vill jag kunna ta bort skyltar från kartan.                   |
+| KR1.6    | Numrera skyltar               | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.6]               | Som användare vill jag kunna numrera skyltarna i ordning.                   |
+| KR2      | Spara bana                    | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test2.1] - [Test2.3]   | Som användare vill jag kunna spara en bana i mitt personliga bibliotek.     |
+| KR2.1    | Namnge bana                   | Funktionellt     | Ej påbörjat  | Hög       | KR2       | [Test2.1]               | Som användare vill jag kunna ge banan ett namn innan jag sparar den.        |
+| KR2.2    | Validera unikt namn           | Funktionellt     | Ej påbörjat  | Hög       | KR2       | [Test2.2]               | Som användare vill jag att systemet validerar att namnet är unikt.          |
+| KR2.3    | Spara layout och metadata     | Funktionellt     | Ej påbörjat  | Hög       | KR2       | [Test2.3]               | Som användare vill jag att banans layout och metadata sparas i databasen.   |
+| KR3      | Exportera bana som PDF        | Funktionellt     | Ej påbörjat  | Medel     | KR2       | [Test3.1] - [Test3.3]   | Som användare vill jag kunna exportera en bana som en PDF-fil.              |
+| KR3.1    | Generera visuell PDF          | Funktionellt     | Ej påbörjat  | Medel     | KR3       | [Test3.1]               | Som användare vill jag att PDF-filen innehåller en visuell representation.  |
+| KR3.2    | Tabell med skyltar i PDF      | Funktionellt     | Ej påbörjat  | Medel     | KR3       | [Test3.2]               | Som användare vill jag att PDF-filen innehåller en tabell med skyltar.      |
+| KR3.3    | Ladda ner PDF                 | Funktionellt     | Ej påbörjat  | Medel     | KR3       | [Test3.3]               | Som användare vill jag kunna ladda ner PDF-filen till min enhet.            |
+| KR4      | Responsivt gränssnitt         | Kvalitetskrav    | Ej påbörjat  | Låg       | -         | [Test4.1] - [Test4.3]   | Som användare vill jag att applikationen fungerar på både dator och mobil.  |
+| KR4.1    | Anpassa till skärmstorlekar   | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.1]               | Som användare vill jag att gränssnittet anpassar sig till olika skärmar.    |
+| KR4.2    | Funktioner på alla enheter    | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.2]               | Som användare vill jag att alla funktioner är tillgängliga på alla enheter. |
+| KR4.3    | Mobilvänlig navigering        | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.3]               | Som användare vill jag att systemet använder en mobilvänlig navigationsmeny.|
+| KR5      | Autentisering av användare    | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test5.1] - [Test5.3]   | Som användare vill jag kunna logga in och ut från applikationen.            |
+| KR5.1    | Registrera konto              | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.1]               | Som användare vill jag kunna registrera ett konto med användarnamn och lösenord. |
+| KR5.2    | Validera inloggning           | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.2]               | Som användare vill jag att systemet validerar mina inloggningsuppgifter.    |
+| KR5.3    | Logga ut                      | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.3]               | Som användare vill jag kunna logga ut från applikationen.                   |
+| KR6      | Installation av PWA           | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test6.1] - [Test6.3]   | Som användare vill jag kunna installera applikationen som en PWA.           |
+| KR6.1    | Visa installationsprompt      | Projektkrav      | Ej påbörjat  | Låg       | KR6       | [Test6.1]               | Som användare vill jag att webbläsaren visar en installationsprompt för PWA.|
+| KR6.2    | Installera applikationen      | Projektkrav      | Ej påbörjat  | Låg       | KR6       | [Test6.2]               | Som användare vill jag att applikationen kan installeras på min enhet.      |
+| KR6.3    | Offlinefunktionalitet         | Projektkrav      | Ej påbörjat  | Låg       | KR6       | [Test6.3]               | Som användare vill jag att applikationen fungerar offline efter installation.|
 
----
-
-## Detaljerade kravspecifikationer
+## User Stories
 
 ### KR1: Skapa ny bana
-- **Typ:** Funktionellt krav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Hög  
-- **Beroenden:** -  
-- **Testfall:** [Test1]  
-- **Beskrivning:** Användaren ska kunna skapa en ny bana genom att placera ut skyltar på en karta. Skyltarna ska kunna flyttas och tas bort.
+- **Som** en användare  
+- **vill jag** kunna skapa en ny bana genom att placera ut skyltar på en karta  
+- **så att** jag kan planera en bana för rallylydnad.
 
 #### Delkrav
-1. **KR1.1:** Användaren ska kunna utgå från en tom karta.  
-2. **KR1.2:** Användaren ska kunna dra och släppa skyltar på kartan från ett skyltbibliotek.  
-3. **KR1.3:** Användaren ska kunna flytta redan placerade skyltar.
-4. **KR1.4:** Användaren ska kunna rotera redan placerade skyltar.
-5. **KR1.5:** Användaren ska kunna ta bort skyltar från kartan.
-6. **KR1.6:** Användaren ska kunna ordningsnumrera redan placerade skyltar.
+1. **Som** en användare  
+   **vill jag** kunna börja med en tom karta  
+   **så att** jag kan skapa en bana från grunden.
+2. **Som** en användare  
+   **vill jag** kunna dra och släppa skyltar från ett bibliotek till kartan  
+   **så att** jag enkelt kan placera ut skyltar.
+3. **Som** en användare  
+   **vill jag** kunna flytta och rotera skyltar på kartan  
+   **så att** jag kan justera deras position och riktning.
+4. **Som** en användare  
+   **vill jag** kunna ta bort skyltar från kartan  
+   **så att** jag kan korrigera misstag.
+5. **Som** en användare  
+   **vill jag** kunna numrera skyltarna i ordning  
+   **så att** banan blir tydlig att följa.
+
+**Testfall kopplade till KR1:**
+- **[Test1.1]:** Verifiera att användaren kan börja med en tom karta.  
+- **[Test1.2]:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
+- **[Test1.3]:** Verifiera att användaren kan flytta redan placerade skyltar.  
+- **[Test1.4]:** Verifiera att användaren kan rotera skyltar på kartan.  
+- **[Test1.5]:** Verifiera att användaren kan ta bort skyltar från kartan.  
+- **[Test1.6]:** Verifiera att användaren kan numrera skyltarna i ordning.  
+
 ---
 
 ### KR2: Spara bana
-- **Typ:** Funktionellt krav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Hög  
-- **Beroenden:** KR1  
-- **Testfall:** [Test2]  
-- **Beskrivning:** Användaren ska kunna spara en skapad bana i sitt personliga bibliotek för senare användning.
+- **Som** en användare  
+- **vill jag** kunna spara en bana i mitt personliga bibliotek  
+- **så att** jag kan återanvända den senare.
 
 #### Delkrav
-1. **KR2.1:** Användaren ska kunna ge banan ett namn innan den sparas.  
-2. **KR2.2:** Systemet ska validera att namnet är unikt för användaren.  
-3. **KR2.3:** Systemet ska spara banans layout och tillhörande metadata i databasen. 
+1. **Som** en användare  
+   **vill jag** kunna ge banan ett namn innan jag sparar den  
+   **så att** jag kan identifiera den enkelt.
+2. **Som** en användare  
+   **vill jag** att systemet validerar att namnet är unikt  
+   **så att** jag inte råkar skriva över en befintlig bana.
+3. **Som** en användare  
+   **vill jag** att banans layout och metadata sparas i databasen  
+   **så att** jag kan återställa den exakt som den var.
+
+**Testfall kopplade till KR2:**
+- **[Test2.1]:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
+- **[Test2.2]:** Verifiera att systemet validerar att namnet är unikt för användaren.  
+- **[Test2.3]:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
 
 ---
 
 ### KR3: Exportera bana som PDF
-- **Typ:** Funktionellt krav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Medel  
-- **Beroenden:** KR2  
-- **Testfall:** [Test3]  
-- **Beskrivning:** Användaren ska kunna exportera en sparad bana som en PDF-fil som innehåller både kartan och en tabell med detaljer.
+- **Som** en användare  
+- **vill jag** kunna exportera en bana som en PDF-fil  
+- **så att** jag kan skriva ut den och använda den offline.
 
 #### Delkrav
-1. **KR3.1:** Systemet ska generera en PDF med en visuell representation av banan.  
-2. **KR3.2:** PDF-filen ska innehålla en tabell med alla skyltar och deras nummer.  
-3. **KR3.3:** Användaren ska kunna ladda ner PDF-filen till sin enhet.  
+1. **Som** en användare  
+   **vill jag** att PDF-filen innehåller en visuell representation av banan  
+   **så att** jag kan se hur den ser ut.
+2. **Som** en användare  
+   **vill jag** att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer  
+   **så att** jag får en tydlig översikt.
+3. **Som** en användare  
+   **vill jag** kunna ladda ner PDF-filen till min enhet  
+   **så att** jag kan använda den när jag behöver.
+
+**Testfall kopplade till KR3:**
+- **[Test3.1]:** Verifiera att systemet genererar en PDF med en visuell representation av banan.  
+- **[Test3.2]:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
+- **[Test3.3]:** Verifiera att användaren kan ladda ner PDF-filen till sin enhet.  
 
 ---
 
 ### KR4: Responsivt gränssnitt
-- **Typ:** Kvalitetskrav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Låg  
-- **Beroenden:** -  
-- **Testfall:** [Test4]  
-- **Beskrivning:** Applikationen ska vara responsiv och fungera på olika enheter, inklusive datorer, surfplattor och mobiler.
+- **Som** en användare  
+- **vill jag** att applikationen fungerar på både dator och mobil  
+- **så att** jag kan använda den på vilken enhet jag vill.
 
 #### Delkrav
-1. **KR4.1:** Gränssnittet ska anpassa sig till olika skärmstorlekar.  
-2. **KR4.2:** Alla funktioner ska vara tillgängliga på både mobil och dator.  
-3. **KR4.3:** Systemet ska använda en mobilvänlig navigationsmeny.  
+1. **Som** en användare  
+   **vill jag** att gränssnittet anpassar sig till olika skärmstorlekar  
+   **så att** det ser bra ut på alla enheter.
+2. **Som** en användare  
+   **vill jag** att alla funktioner är tillgängliga på både mobil och dator  
+   **så att** jag inte begränsas av min enhet.
+3. **Som** en användare  
+   **vill jag** att systemet använder en mobilvänlig navigationsmeny  
+   **så att** det är enkelt att navigera på mindre skärmar.
+
+**Testfall kopplade till KR4:**
+- **[Test4.1]:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
+- **[Test4.2]:** Verifiera att alla funktioner är tillgängliga på både mobil och dator.  
+- **[Test4.3]:** Verifiera att systemet använder en mobilvänlig navigationsmeny.  
 
 ---
 
 ### KR5: Autentisering av användare
-- **Typ:** Projektkrav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Låg  
-- **Beroenden:** -  
-- **Testfall:** [Test5]  
-- **Beskrivning:** Användaren ska kunna logga in och ut från applikationen med hjälp av ett användarnamn och lösenord.
+- **Som** en användare  
+- **vill jag** kunna logga in och ut från applikationen  
+- **så att** mina banor är skyddade och endast tillgängliga för mig.
 
 #### Delkrav
-1. **KR5.1:** Användaren ska kunna registrera ett konto med användarnamn, e-post och lösenord.  
-2. **KR5.2:** Systemet ska validera inloggningsuppgifter mot databasen.  
-3. **KR5.3:** Användaren ska kunna logga ut från applikationen.
+1. **Som** en användare  
+   **vill jag** kunna registrera ett konto med användarnamn, e-post och lösenord  
+   **så att** jag kan skapa en personlig profil.
+2. **Som** en användare  
+   **vill jag** att systemet validerar mina inloggningsuppgifter  
+   **så att** endast jag kan komma åt mitt konto.
+3. **Som** en användare  
+   **vill jag** kunna logga ut från applikationen  
+   **så att** ingen annan kan använda mitt konto.
+
+**Testfall kopplade till KR5:**
+- **[Test5.1]:** Verifiera att användaren kan registrera ett konto med användarnamn, e-post och lösenord.  
+- **[Test5.2]:** Verifiera att systemet validerar inloggningsuppgifter mot databasen.  
+- **[Test5.3]:** Verifiera att användaren kan logga ut från applikationen.  
 
 ---
 
 ### KR6: Installation av PWA
-- **Typ:** Projektkrav  
-- **Status:** Ej påbörjat  
-- **Prioritet:** Låg  
-- **Beroenden:** -  
-- **Testfall:** [Test6]  
-- **Beskrivning:** Användare ska kunna installera applikationen.
+- **Som** en användare  
+- **vill jag** kunna installera applikationen som en PWA  
+- **så att** jag kan använda den offline och som en fristående app.
 
 #### Delkrav
-1. **KR6.1:** Webbläsaren ska visa en installationsprompt för PWA.  
-2. **KR6.2:** Applikationen ska kunna installeras på användarens enhet.  
-3. **KR6.3:** Applikationen ska fungera offline efter installation.
+1. **Som** en användare  
+   **vill jag** att webbläsaren visar en installationsprompt för PWA  
+   **så att** jag enkelt kan installera applikationen.
+2. **Som** en användare  
+   **vill jag** att applikationen kan installeras på min enhet  
+   **så att** jag kan använda den som en fristående app.
+3. **Som** en användare  
+   **vill jag** att applikationen fungerar offline efter installation  
+   **så att** jag kan använda den utan internetuppkoppling.
+
+**Testfall kopplade till KR6:**
+- **[Test6.1]:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
+- **[Test6.2]:** Verifiera att applikationen kan installeras på användarens enhet.  
+- **[Test6.3]:** Verifiera att applikationen fungerar offline efter installation.  
 
 ---
 
 ## Testfall
-- **[Test1]:** Verifiera att användaren kan skapa en ny bana och placera ut skyltar.  
-- **[Test2]:** Verifiera att en bana kan sparas och laddas om korrekt.  
-- **[Test3]:** Verifiera att en sparad bana kan exporteras som en PDF-fil.  
-- **[Test4]:** Verifiera att gränssnittet fungerar korrekt på olika enheter.  
-- **[Test5]:** Verifiera att användaren kan logga in och ut med korrekta uppgifter.  
-- **[Test6]:** Verifiera att när applikationen startas erbjuder webbläsaren möjligheten att installera applikationen.
+- **[Test1.1] - [Test1.6]:** Testfall för att verifiera skapandet av en ny bana.  
+- **[Test2.1] - [Test2.3]:** Testfall för att verifiera sparande av en bana.  
+- **[Test3.1] - [Test3.3]:** Testfall för att verifiera export av en bana som PDF.  
+- **[Test4.1] - [Test4.3]:** Testfall för att verifiera responsivt gränssnitt.  
+- **[Test5.1] - [Test5.3]:** Testfall för att verifiera autentisering av användare.  
+- **[Test6.1] - [Test6.3]:** Testfall för att verifiera installation av PWA.  
