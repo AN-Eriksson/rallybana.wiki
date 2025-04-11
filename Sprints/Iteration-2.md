@@ -36,8 +36,8 @@ En första prototyp av användargränssnittet för editorn är påbörjad.
 | Fortsatt arbete med prototyp användargränssnitt    |                       |                                   | 8           |             |
 | Undersök sparande till databas                     |                       |                                   | 4           |             |
 | Skapa sprint backlog för nästa iteration           |                       |                                   | 3           |             |
-| Grupparbete|                                       |                       |                                   | 3           |             |
-| Standupmöte med grupp och examinator|              |                                                           | 2           |             |
+| Grupparbete                                        |                       |                                   | 3           |             |
+| Standupmöte med grupp och examinator               |                       |                                   | 2           |             |
 |                                                    |                       |                                   |             |             |
 |                                                    |                       | Summa                             | 44          |             |
 |                                                    |                       | Tid sedan föregående iteration    |             |             |
