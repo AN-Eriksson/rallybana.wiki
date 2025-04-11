@@ -13,30 +13,32 @@
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu implementera en miljövariabel på produktionsservern och på den lokala servern.-->
 
 **Sprint backlog v2 (v16)**
-- KR1: Skapa ny bana - fortsatt arbete med prototypgränssnitt.
-- KR2: Spara bana - Undersök hur banan med skyltarnas position kan sparas på ett sätt så att de kan återställas när banan hämtas från databas.
-- KR3: Exportera bana som PDF - Undersök hur PDF kan exporteras. 
+- KR1(1.1 - 1.6): Skapa ny bana - fortsatt arbete med prototypgränssnitt.
+- KR2(2.1 - 2.3): Spara bana - Undersök hur banan med skyltarnas position kan sparas på ett sätt så att de kan återställas när banan hämtas från databas.
 
 **Analys av föregående iteration.**
 
-Andra veckan...
+Andra veckan bestod till stor del av dokumentationsarbete där product backlog och risklista påbörjades.
+Krav kring funktionalitet diskuterades och togs fram tillsammans med kund.
+En första prototyp av användargränssnittet för editorn är påbörjad.
 #### Tidsrapport
 
-| Uppgift | Krav | Teststatus | Skattad tid | Verklig tid |
-|---------|------|------------|-------------|-------------|
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      |            |             |             |
-|         |      | Summa      |             |             |
-|         |      | Tid sedan föregående iteration |       |             |
-|         |      | Tid totalt i projektet |             |             |
+
+
+
+| Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
+|----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
+| Läs information och planering v3                   |                       |                                   | 1           |             |
+| Läs kapitel 5, 6, 7 i kurslitteraturen, sammanfatta|                       |                                   | 8           |             |
+| Jobba vidare med product backlog                   |                       |                                   | 4           |             |
+| Inled implementation, fokus risker                 |                       |                                   | 8           |             |
+| Utforma initial testplan                           |                       |                                   | 3           |             |
+| Fortsatt arbete med prototyp användargränssnitt    |                       |                                   | 8           |             |
+| Undersök sparande till databas                     |                       |                                   | 4           |             |
+| Skapa sprint backlog för nästa iteration           |                       |                                   | 3           |             |
+| Grupparbete|                                       |                       |                                   | 3           |             |
+| Standupmöte med grupp och examinator|              |                                                           | 2           |             |
+|                                                    |                       |                                   |             |             |
+|                                                    |                       | Summa                             | 44          |             |
+|                                                    |                       | Tid sedan föregående iteration    |             |             |
+|                                                    |                       | Tid totalt i projektet            |             |             |

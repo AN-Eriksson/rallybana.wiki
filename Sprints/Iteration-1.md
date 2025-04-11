@@ -38,21 +38,20 @@ Under arbetet med visionen undersöktes vilka lösningar på problemet som finns
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Läs information och planering v2                   |                       |                                   | 2           |             |
-| Läs kapitel 4, 8, 23 i kurslitteraturen, sammanfatta|                      |                                  | 8           |            |
-| Standupmöte med grupp och examinator                |                      |                                  | 1            | 1
-| Läs om krav och testning på Coursepress             |                      |                                  | 2            | 1            |
-| Färdigställ vision                                  |                       |                                 | 2            |              |
-| Se youtubevideos om kravhantering, sammanfatta      |                        |                                | 3         |          |
-| Påbörja product backlog                            |                       |                                   | 2           |            |
-| Utforma risklista                                   |                       |                                   | 2           |            |
-| Undersök tänkta teknikers lämplighet och möjliga alternativ|                 |                                   | 6            |            |
-| Diskussion med kund kring funktionalitet och krav på MVP            |                       |                                   | 2            |            |
-| Skapa sprint backlog för nästa iteration            |                       |                                   | 6           |           |
-| Planera nästa veckas arbete utifrån tillgänglig tid och sprint backlog     |                       |           | 5          |            |
-| Skissa på grafiskt användargränssnitt              |                       |                                   | 5            |            |
-| Grupparbete                                        |                       |                                   | 4           |            |
+| Läs information och planering v2                   |                       |                                   | 2           | 2           |
+| Läs kapitel 4, 8, 23 i kurslitteraturen, sammanfatta|                      |                                   | 8           | 6           |
+| Standupmöte med grupp och examinator                |                      |                                   | 1           | 1           |
+| Läs om krav och testning på Coursepress             |                      |                                   | 2           | 1           |
+| Färdigställ vision                                  |                      |                                   | 2           | 1           |
+| Se youtubevideos om kravhantering, sammanfatta      |                      |                                   | 3           | 4           |
+| Påbörja product backlog                            |                       |                                   | 2           | 1           |
+| Utforma risklista                                   |                      |                                   | 2           | 2           |
+| Undersök tänkta teknikers lämplighet och möjliga alternativ|               |                                   | 6           | 1           |
+| Diskussion med kund kring funktionalitet och krav på MVP|                  |                                   | 2           | 2           |
+| Skapa sprint backlog för nästa iteration            |                      |                                   | 6           | 3           |
+| Skissa på grafiskt användargränssnitt              |                       |                                   | 5           | 7           |
+| Grupparbete                                        |                       |                                   | 4           |             |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 46         |         |
+|                                                    |                       | Summa                             | 45          | 37 (+grupparb.) |
 |                                                    |                       | Tid sedan föregående iteration    |             |             |
-|                                                    |                       | Tid totalt i projektet            | 31.5        |         |
+|                                                    |                       | Tid totalt i projektet            | 76.5        | 28.5+37+grupparb.     |
