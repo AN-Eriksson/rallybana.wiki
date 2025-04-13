@@ -28,7 +28,7 @@ En första prototyp av användargränssnittet för editorn är påbörjad.
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Läs information och planering v3                   |                       |                                   | 1           |             |
+| Läs information och planering v3                   |                       |                                   | 5           |             |
 | Läs kapitel 5, 6, 7 i kurslitteraturen, sammanfatta|                       |                                   | 8           |             |
 | Jobba vidare med product backlog                   |                       |                                   | 4           |             |
 | Inled implementation, fokus risker                 |                       |                                   | 8           |             |
@@ -39,6 +39,6 @@ En första prototyp av användargränssnittet för editorn är påbörjad.
 | Grupparbete                                        |                       |                                   | 3           |             |
 | Standupmöte med grupp och examinator               |                       |                                   | 2           |             |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 44          |             |
-|                                                    |                       | Tid sedan föregående iteration    |             |             |
+|                                                    |                       | Summa                             | 45          |             |
+|                                                    |                       | Tid sedan föregående iteration    | 76.5        | 68.5        |       
 |                                                    |                       | Tid totalt i projektet            |             |             |

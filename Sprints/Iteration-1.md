@@ -50,8 +50,8 @@ Under arbetet med visionen undersöktes vilka lösningar på problemet som finns
 | Diskussion med kund kring funktionalitet och krav på MVP|                  |                                   | 2           | 2           |
 | Skapa sprint backlog för nästa iteration            |                      |                                   | 6           | 3           |
 | Skissa på grafiskt användargränssnitt              |                       |                                   | 5           | 7           |
-| Grupparbete                                        |                       |                                   | 4           |             |
+| Grupparbete                                        |                       |                                   | 4           | 3           |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 45          | 37 (+grupparb.) |
+|                                                    |                       | Summa                             | 45          | 40          |
 |                                                    |                       | Tid sedan föregående iteration    |             |             |
-|                                                    |                       | Tid totalt i projektet            | 76.5        | 28.5+37+grupparb.     |
+|                                                    |                       | Tid totalt i projektet            | 76.5        | 68.5|
