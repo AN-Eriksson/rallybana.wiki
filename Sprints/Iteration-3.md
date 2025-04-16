@@ -29,15 +29,16 @@ Funktionen för att kunna spara och återställa kartor från databas har unders
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Läs information och planering v4                   |                       |                                   | 5           |             |
-| Läs kapitel x, x, x i kurslitteraturen, sammanfatta|                       |                                   | 8           |             |
+| Läs information och planering v4                   |                       |                                   | 2           |             |
+| Läs kapitel 9 och 25 i kurslitteraturen, sammanfatta|                      |                                   | 6           |             |
 | Jobba vidare med product backlog                   |                       |                                   | 2           |             |
-| Implementera features för användargränssnitt enl. plan|                    |                                   | 10           |             |
+| Implementera features för användargränssnitt enl. plan|                    |                                   | 10          |             |
+| Implementera initial Express-backend               |                       |                                   | 4           |             |
 | Sätt upp databas och data model för sparande av banor|                     |                                   | 8           |             |
 | Skapa sprint backlog för nästa iteration           |                       |                                   | 3           |             |
 | Grupparbete                                        |                       |                                   | 3           |             |
 | Standupmöte med grupp och examinator               |                       |                                   | 2           |             |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             |             |             |
+|                                                    |                       | Summa                             | 40          |             |
 |                                                    |                       | Tid sedan föregående iteration    |             |         |       
 |                                                    |                       | Tid totalt i projektet            |             |             |
