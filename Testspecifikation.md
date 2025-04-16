@@ -1,4 +1,4 @@
-Testspecifikationen visar hur testningen ska gå till och hur testning genomförs. 
+<!-- Testspecifikationen visar hur testningen ska gå till och hur testning genomförs. 
 
 Några angreppssätt för testning är:
 
@@ -33,4 +33,215 @@ Använder man automatiserad testning med hjälp av testramverk (så som mocha f�
 
 **Målet är att en oberoende testare skall kunna genomföra och avgöra om avgöra om testet är lyckat eller inte.** Glöm inte heller att testning inte enbart är ett mekaniskt arbete, försök att vara kreativa era testfall och hitta kluriga situationer som ni inte tänkt på.
 
-Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att man inte testar bra är att man inte hittar några buggar. **Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet! Glöm inte heller att använda din projektgrupp där ni hela tiden kan testa varandras applikationer och på så sätt hitta buggar**
+Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att man inte testar bra är att man inte hittar några buggar. **Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet! Glöm inte heller att använda din projektgrupp där ni hela tiden kan testa varandras applikationer och på så sätt hitta buggar** -->
+
+# Testplan
+
+Denna testplan beskriver hur applikationen testas för att säkerställa att kraven i **Product-backlog.md** uppfylls.
+
+## Testverktyg
+- **Manuell testning:** Utförs enligt steg-för-steg-beskrivningar i denna testplan.
+
+## Testfall
+
+### Testfall 1: Skapa ny bana (KR1)
+- **Referens:** KR1  
+- **Indata:** Användaren öppnar editorn och börjar med en tom karta.  
+- **Utdata:** En tom karta visas i editorn.  
+- **Steg-för-steg:**
+  1. Öppna applikationen.
+  2. Navigera till "Skapa ny bana".
+  3. Verifiera att en tom karta visas i editorn.  
+
+#### Deltestfall
+- **KR1.1:** Verifiera att användaren kan börja med en tom karta.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen.
+    2. Klicka på "Skapa ny bana".
+    3. Kontrollera att kartan är tom.
+
+- **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen och navigera till editorn.
+    2. Dra en skylt från biblioteket och släpp den på kartan.
+    3. Kontrollera att skylten visas på kartan.
+
+- **KR1.3:** Verifiera att användaren kan flytta redan placerade skyltar.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Klicka och dra skylten till en ny position.
+    3. Kontrollera att skylten har flyttats.
+
+- **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Använd rotationsverktyget för att rotera skylten.
+    3. Kontrollera att skylten har roterats korrekt.
+
+- **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Klicka på skylten och välj "Ta bort".
+    3. Kontrollera att skylten har tagits bort.
+
+- **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.  
+  - **Steg-för-steg:**
+    1. Placera flera skyltar på kartan.
+    2. Använd numreringsverktyget för att numrera skyltarna.
+    3. Kontrollera att skyltarna är numrerade i rätt ordning.
+
+---
+
+### Testfall 2: Spara bana (KR2)
+- **Referens:** KR2  
+- **Indata:** Användaren skapar en bana och sparar den med ett unikt namn.  
+- **Utdata:** Banan sparas i databasen och visas i listan över sparade banor.  
+- **Steg-för-steg:**
+  1. Skapa en ny bana med minst tre skyltar.
+  2. Klicka på "Spara".
+  3. Ange ett unikt namn och bekräfta.
+  4. Verifiera att banan visas i listan över sparade banor.  
+
+#### Deltestfall
+- **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana.
+    2. Klicka på "Spara".
+    3. Ange ett namn för banan och bekräfta.
+    4. Kontrollera att namnet sparas korrekt.
+
+- **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana och försök spara den med ett namn som redan används.
+    2. Kontrollera att systemet visar ett felmeddelande om att namnet inte är unikt.
+
+- **KR2.3:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana med flera skyltar.
+    2. Spara banan.
+    3. Öppna banan igen och kontrollera att layout och metadata är intakta.
+
+---
+
+### Testfall 3: Exportera bana som PDF (KR3)
+- **Referens:** KR3  
+- **Indata:** Användaren exporterar en sparad bana som PDF.  
+- **Utdata:** En PDF-fil genereras med en visuell representation av banan och en tabell med skyltar.  
+- **Steg-för-steg:**
+  1. Öppna en sparad bana.
+  2. Klicka på "Exportera som PDF".
+  3. Verifiera att PDF-filen innehåller banan och en tabell med skyltar.  
+
+#### Deltestfall
+- **KR3.1:** Verifiera att PDF-filen innehåller en visuell representation av banan.  
+  - **Steg-för-steg:**
+    1. Exportera en bana som PDF.
+    2. Öppna PDF-filen.
+    3. Kontrollera att banans visuella representation finns i PDF-filen.
+
+- **KR3.2:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
+  - **Steg-för-steg:**
+    1. Exportera en bana som PDF.
+    2. Öppna PDF-filen.
+    3. Kontrollera att en tabell med skyltarnas nummer och detaljer finns i PDF-filen.
+
+- **KR3.3:** Verifiera att användaren kan ladda ner PDF-filen till sin enhet.  
+  - **Steg-för-steg:**
+    1. Klicka på "Exportera som PDF".
+    2. Kontrollera att PDF-filen laddas ner till enheten.
+    3. Öppna PDF-filen och verifiera dess innehåll.
+
+---
+
+### Testfall 4: Responsivt gränssnitt (KR4)
+- **Referens:** KR4  
+- **Indata:** Användaren öppnar applikationen på olika enheter (mobil, surfplatta, dator).  
+- **Utdata:** Gränssnittet anpassar sig till enhetens skärmstorlek.  
+- **Steg-för-steg:**
+  1. Öppna applikationen på en mobiltelefon.
+  2. Verifiera att gränssnittet är mobilvänligt.
+  3. Upprepa på en surfplatta och dator.  
+
+#### Deltestfall
+- **KR4.1:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen på en mobiltelefon.
+    2. Kontrollera att gränssnittet anpassar sig till skärmstorleken.
+
+- **KR4.2:** Verifiera att alla funktioner är tillgängliga på både mobil och dator.  
+  - **Steg-för-steg:**
+    1. Testa alla funktioner på en mobiltelefon.
+    2. Upprepa samma tester på en dator.
+    3. Kontrollera att alla funktioner fungerar på båda enheterna.
+
+- **KR4.3:** Verifiera att systemet använder en mobilvänlig navigationsmeny.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen på en mobiltelefon.
+    2. Navigera genom menyerna.
+    3. Kontrollera att navigationsmenyn är mobilvänlig.
+
+---
+
+### Testfall 5: Autentisering av användare (KR5)
+- **Referens:** KR5  
+- **Indata:** Användaren försöker logga in med korrekta och felaktiga uppgifter.  
+- **Utdata:** Inloggning lyckas med korrekta uppgifter och misslyckas med felaktiga.  
+
+#### Deltestfall
+- **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
+  - **Steg-för-steg:**
+    1. Navigera till registreringssidan.
+    2. Ange ett användarnamn och lösenord.
+    3. Klicka på "Registrera" och verifiera att kontot skapas.
+
+- **KR5.2:** Verifiera att systemet validerar inloggningsuppgifter.  
+  - **Steg-för-steg:**
+    1. Ange korrekta inloggningsuppgifter och logga in.
+    2. Ange felaktiga inloggningsuppgifter och verifiera att inloggningen misslyckas.
+
+- **KR5.3:** Verifiera att användaren kan logga ut från applikationen.  
+  - **Steg-för-steg:**
+    1. Logga in på applikationen.
+    2. Klicka på "Logga ut".
+    3. Kontrollera att användaren loggas ut.
+
+---
+
+### Testfall 6: Installation av PWA (KR6)
+- **Referens:** KR6  
+- **Indata:** Användaren installerar applikationen som en PWA.  
+- **Utdata:** Applikationen installeras och fungerar offline.  
+
+#### Deltestfall
+- **KR6.1:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen i en webbläsare som stöder PWA.
+    2. Kontrollera att installationsprompten visas.
+
+- **KR6.2:** Verifiera att applikationen kan installeras på användarens enhet.  
+  - **Steg-för-steg:**
+    1. Klicka på "Installera".
+    2. Kontrollera att applikationen installeras som en fristående app.
+
+- **KR6.3:** Verifiera att applikationen fungerar offline efter installation.  
+  - **Steg-för-steg:**
+    1. Installera applikationen som en PWA.
+    2. Stäng av internetanslutningen.
+    3. Öppna applikationen och verifiera att den fungerar offline.
+
+---
+
+## Teststrategi
+1. **Prioritering:** Testa riskfyllda delar först, enligt risklistans prioordning.
+2. **Manuell testning:** Utförs för alla funktioner enligt steg-för-steg-beskrivningar.
+3. **Dokumentation:** Alla testresultat dokumeteras i filen testrapport.
+
+## Teststatus
+- Testfall 1: Ej påbörjat  
+- Testfall 2: Ej påbörjat  
+- Testfall 3: Ej påbörjat  
+- Testfall 4: Ej påbörjat  
+- Testfall 5: Ej påbörjat  
+- Testfall 6: Ej påbörjat  
+
+---
