@@ -12,7 +12,7 @@
 **Analys av föregående iteration.**
 Man kan nu göra inlägg i bloggen och texten i dessa kan formateras. Dock tog det lite längre tid än förväntat (framförallt valideringen) och därför har funktionaliteten för likes flyttats fram till denna vecka. Hade även lite problem med att få leveransen att fungera till driftsmiljön, men det visade sig vara ett lösenord till databasen som var fel, så jag ska nu implementera en miljövariabel på produktionsservern och på den lokala servern.-->
 
-**Sprint backlog v2 (v16)**
+**Sprint backlog 2 (v16)**
 - KR1(1.1 - 1.6): Skapa ny bana - fortsatt arbete med prototypgränssnitt.
 - KR2(2.1 - 2.3): Spara bana - Undersök hur banan med skyltarnas position kan sparas på ett sätt så att de kan återställas när banan hämtas från databas.
 
@@ -41,4 +41,4 @@ En första prototyp av användargränssnittet för editorn är påbörjad.
 |                                                    |                       |                                   |             |             |
 |                                                    |                       | Summa                             | 45          |             |
 |                                                    |                       | Tid sedan föregående iteration    | 76.5        | 68.5        |       
-|                                                    |                       | Tid totalt i projektet            |             |             |
+|                                                    |                       | Tid totalt i projektet            | 121.5       |             |
