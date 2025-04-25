@@ -36,9 +36,9 @@ Funktionen för att kunna spara och återställa kartor från databas har unders
 | Implementera initial Express-backend               |                       |                                   | 4           | 4           |
 | Sätt upp databas och data model för sparande av banor|                     |                                   | 8           | 6            |
 | Skapa sprint backlog för nästa iteration           |                       |                                   | 3           | 3            |
-| Grupparbete                                        |                       |                                   | 3           |             |
+| Grupparbete                                        |                       |                                   | 3           |  3           |
 | Standupmöte med grupp och examinator               |                       |                                   | 2           |  1          |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 40          | 33          |
+|                                                    |                       | Summa                             | 40          | 36          |
 |                                                    |                       | Tid sedan föregående iteration    | 121.5       | 109.5        |       
-|                                                    |                       | Tid totalt i projektet            | 161.5       |             |
+|                                                    |                       | Tid totalt i projektet            | 161.5       | 145.5            |

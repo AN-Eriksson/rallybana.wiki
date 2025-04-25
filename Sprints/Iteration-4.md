@@ -29,13 +29,13 @@ Krav 1.1 - 1.3 implementerade och testade.
 | Läs information och planering v5                   |                       |                                   | 2           |             |
 | Läs kapitel 15, 16, 18 i kurslitteraturen, sammanfatta|                    |                                   | 8           |            |
 | Jobba vidare med product backlog                   |                       |                                   | 1           |            |
-| Implementera features för användargränssnitt enl. plan|                    | 1.1 - 1-3 klara                   | 10          |             |
-| Implementera features kopplade till spara/läsa från DB.|                   |                                   | 4           |            |
+| Implementera features för användargränssnitt enl. plan|                    | 1.1 - 1-3 klara                   | 8          |             |
+| Implementera features kopplade till spara/läsa från DB.|                   |                                   | 1           |            |
 | Sätt upp databas och data model för sparande av banor|                     |                                   | 8           |             |
 | Skapa sprint backlog för nästa iteration           |                       |                                   | 3           |             |
 | Grupparbete                                        |                       |                                   | 3           |             |
 | Standupmöte med grupp och examinator               |                       |                                   | 2           |            |
 |                                                    |                       |                                   |             |             |
-|                                                    |                       | Summa                             | 41          |           |
-|                                                    |                       | Tid sedan föregående iteration    | 161.5       |        |       
-|                                                    |                       | Tid totalt i projektet            | 202.5       |             |
+|                                                    |                       | Summa                             | 40          |           |
+|                                                    |                       | Tid sedan föregående iteration    | 161.5       | 145.5       |       
+|                                                    |                       | Tid totalt i projektet            | 201.5       |             |
