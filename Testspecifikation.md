@@ -75,7 +75,7 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
   - **Steg-för-steg:**
     1. Placera en skylt på kartan.
-    2. Använd rotationsverktyget för att rotera skylten.
+    2. Klicka på skylten med vänster och höger musknappar.
     3. Kontrollera att skylten har roterats korrekt.
 
 - **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
@@ -100,7 +100,7 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
   1. Skapa en ny bana med minst tre skyltar.
   2. Klicka på "Spara".
   3. Ange ett unikt namn och bekräfta.
-  4. Verifiera att banan visas i listan över sparade banor.  
+  4. Verifiera att banan visas i listan över sparade banor på User-sidan. 
 
 #### Deltestfall
 - **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
