@@ -98,7 +98,7 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **Utdata:** Banan sparas i databasen och visas i listan över sparade banor.  
 - **Steg-för-steg:**
   1. Skapa en ny bana med minst tre skyltar.
-  2. Klicka på "Spara".
+  2. Klicka på "Save map".
   3. Ange ett unikt namn och bekräfta.
   4. Verifiera att banan visas i listan över sparade banor på User-sidan. 
 
@@ -106,9 +106,9 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
   - **Steg-för-steg:**
     1. Skapa en ny bana.
-    2. Klicka på "Spara".
+    2. Klicka på "Save map".
     3. Ange ett namn för banan och bekräfta.
-    4. Kontrollera att namnet sparas korrekt.
+    4. Kontrollera att namnet sparas korrekt genom att titta på User-sidan.
 
 - **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
   - **Steg-för-steg:**
@@ -119,7 +119,8 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
   - **Steg-för-steg:**
     1. Skapa en ny bana med flera skyltar.
     2. Spara banan.
-    3. Öppna banan igen och kontrollera att layout och metadata är intakta.
+    3. Navigera till User-sidan
+    4. Öppna banan igen och kontrollera att layout och metadata är intakta.
 
 ---
 

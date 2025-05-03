@@ -5,14 +5,14 @@
 | ID       | Namn                          | Typ              | Status       | Prioritet | Beroenden | Testfall                | Beskrivning                                                                 |
 |----------|-------------------------------|------------------|--------------|-----------|-----------|-------------------------|-----------------------------------------------------------------------------|
 | KR1      | Skapa ny bana                 | Funktionellt     | Påbörjat     | Hög       | -         | [Test1.1] - [Test1.6]   | Som användare vill jag kunna skapa en ny bana genom att placera ut skyltar. |
-| KR1.1    | Börja med en tom karta        | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.1]               | Som användare vill jag kunna börja med en tom karta.                        |
+| KR1.1    | Börja med en tom karta        | Funktionellt     | Klart  | Hög       | KR1       | [Test1.1]               | Som användare vill jag kunna börja med en tom karta.                        |
 | KR1.2    | Dra och släppa skyltar        | Funktionellt     | Klart        | Hög       | KR1       | [Test1.2]               | Som användare vill jag kunna dra och släppa skyltar från ett bibliotek.     |
 | KR1.3    | Flytta skyltar                | Funktionellt     | Klart        | Hög       | KR1       | [Test1.3]               | Som användare vill jag kunna flytta redan placerade skyltar.                |
 | KR1.4    | Rotera skyltar                | Funktionellt     | Klart        | Hög       | KR1       | [Test1.4]               | Som användare vill jag kunna rotera skyltar på kartan.                      |
 | KR1.5    | Ta bort skyltar               | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.5]               | Som användare vill jag kunna ta bort skyltar från kartan.                   |
 | KR1.6    | Numrera skyltar               | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.6]               | Som användare vill jag kunna numrera skyltarna i ordning.                   |
 | KR2      | Spara bana                    | Funktionellt     | Påbörjat     | Hög       | KR1       | [Test2.1] - [Test2.4]   | Som användare vill jag kunna spara en bana i mitt personliga bibliotek.     |
-| KR2.1    | Namnge bana                   | Funktionellt     | Ej påbörjat  | Hög       | KR2       | [Test2.1]               | Som användare vill jag kunna ge banan ett namn innan jag sparar den.        |
+| KR2.1    | Namnge bana                   | Funktionellt     | Påbörjat     | Hög       | KR2       | [Test2.1]               | Som användare vill jag kunna ge banan ett namn innan jag sparar den.        |
 | KR2.2    | Validera unikt namn           | Funktionellt     | Klart        | Hög       | KR2       | [Test2.2]               | Som användare vill jag att systemet validerar att namnet är unikt.          |
 | KR2.3    | Spara layout och metadata     | Funktionellt     | Påbörjat     | Hög       | KR2       | [Test2.3]               | Som användare vill jag att banans layout och metadata sparas i databasen.   |
 | KR2.3    | Hämta karta från databasen    | Funktionellt     | Påbörjat     | Hög       | KR2       | [Test2.4]               | Som användare vill jag att banans layout och metadata hämtas från databasen |
