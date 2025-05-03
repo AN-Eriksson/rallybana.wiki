@@ -185,8 +185,8 @@
 
 ## Testfall
 - **[Test1.1] - [Test1.6]:** Testfall för att verifiera skapandet av en ny bana.  
-- **[Test2.1] - [Test2.3]:** Testfall för att verifiera sparande av en bana.  
+- **[Test2.1] - [Test2.4]:** Testfall för att verifiera sparande och återställning av en bana.  
 - **[Test3.1] - [Test3.3]:** Testfall för att verifiera export av en bana som PDF.  
 - **[Test4.1] - [Test4.3]:** Testfall för att verifiera responsivt gränssnitt.  
 - **[Test5.1] - [Test5.3]:** Testfall för att verifiera autentisering av användare.  
-- **[Test6.1] - [Test6.3]:** Testfall för att verifiera installation av PWA.  
+- **[Test6.1] - [Test6.3]:** Testfall för att verifiera installation av PWA.
