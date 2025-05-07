@@ -9,7 +9,7 @@
 | KR1.2    | Dra och släppa skyltar        | Funktionellt     | Klart        | Hög       | KR1       | [Test1.2]               | Som användare vill jag kunna dra och släppa skyltar från ett bibliotek.     |
 | KR1.3    | Flytta skyltar                | Funktionellt     | Klart        | Hög       | KR1       | [Test1.3]               | Som användare vill jag kunna flytta redan placerade skyltar.                |
 | KR1.4    | Rotera skyltar                | Funktionellt     | Klart        | Hög       | KR1       | [Test1.4]               | Som användare vill jag kunna rotera skyltar på kartan.                      |
-| KR1.5    | Ta bort skyltar               | Funktionellt     | Ej testat    | Hög       | KR1       | [Test1.5]               | Som användare vill jag kunna ta bort skyltar från kartan.                   |
+| KR1.5    | Ta bort skyltar               | Funktionellt     | Klart        | Hög       | KR1       | [Test1.5]               | Som användare vill jag kunna ta bort skyltar från kartan.                   |
 | KR1.6    | Numrera skyltar               | Funktionellt     | Ej påbörjat  | Hög       | KR1       | [Test1.6]               | Som användare vill jag kunna numrera skyltarna i ordning.                   |
 | KR2      | Spara bana                    | Funktionellt     | Klart        | Hög       | KR1       | [Test2.1] - [Test2.4]   | Som användare vill jag kunna spara en bana i mitt personliga bibliotek.     |
 | KR2.1    | Namnge bana                   | Funktionellt     | Klart        | Hög       | KR2       | [Test2.1]               | Som användare vill jag kunna ge banan ett namn innan jag sparar den.        |
@@ -181,7 +181,7 @@
 ## Testfall
 - **[Test1.1] - [Test1.6]:** Testfall för att verifiera skapandet av en ny bana.  
 - **[Test2.1] - [Test2.4]:** Testfall för att verifiera sparande och återställning av en bana.  
-- **[Test3.1] - [Test3.3]:** Testfall för att verifiera export av en bana som PDF.  
+- **[Test3.1] - [Test3.2]:** Testfall för att verifiera export av en bana som PDF.  
 - **[Test4.1] - [Test4.3]:** Testfall för att verifiera responsivt gränssnitt.  
 - **[Test5.1] - [Test5.3]:** Testfall för att verifiera autentisering av användare.  
 - **[Test6.1] - [Test6.3]:** Testfall för att verifiera installation av PWA.
