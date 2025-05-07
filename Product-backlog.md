@@ -19,7 +19,6 @@
 | KR3      | Exportera bana som PDF        | Funktionellt     | Påbörjat     | Medel     | KR2       | [Test3.1] - [Test3.3]   | Som användare vill jag kunna exportera en bana som en PDF-fil.              |
 | KR3.1    | Generera visuell PDF          | Funktionellt     | Påbörjat     | Medel     | KR3       | [Test3.1]               | Som användare vill jag att PDF-filen innehåller en visuell representation.  |
 | KR3.2    | Tabell med skyltar i PDF      | Funktionellt     | Ej påbörjat  | Medel     | KR3       | [Test3.2]               | Som användare vill jag att PDF-filen innehåller en tabell med skyltar.      |
-| KR3.3    | Ladda ner PDF                 | Funktionellt     | Påbörjat     | Medel     | KR3       | [Test3.3]               | Som användare vill jag kunna ladda ner PDF-filen till min enhet.            |
 | KR4      | Responsivt gränssnitt         | Kvalitetskrav    | Påbörjat     | Låg       | -         | [Test4.1] - [Test4.3]   | Som användare vill jag att applikationen fungerar på både dator och mobil.  |
 | KR4.1    | Anpassa till skärmstorlekar   | Kvalitetskrav    | Påbörjat     | Låg       | KR4       | [Test4.1]               | Som användare vill jag att gränssnittet anpassar sig till olika skärmar.    |
 | KR4.2    | Funktioner på alla enheter    | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.2]               | Som användare vill jag att alla funktioner är tillgängliga på alla enheter. |
@@ -103,14 +102,10 @@
 2. **Som** en användare  
    **vill jag** att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer  
    **så att** jag får en tydlig översikt.
-3. **Som** en användare  
-   **vill jag** kunna ladda ner PDF-filen till min enhet  
-   **så att** jag kan använda den när jag behöver.
 
 **Testfall kopplade till KR3:**
 - **[Test3.1]:** Verifiera att systemet genererar en PDF med en visuell representation av banan.  
 - **[Test3.2]:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
-- **[Test3.3]:** Verifiera att användaren kan ladda ner PDF-filen till sin enhet.  
 
 ---
 

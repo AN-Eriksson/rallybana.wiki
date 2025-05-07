@@ -46,23 +46,24 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 
 ### Testfall 1: Skapa ny bana (KR1)
 - **Referens:** KR1  
-- **Indata:** Användaren öppnar editorn och börjar med en tom karta.  
-- **Utdata:** En tom karta visas i editorn.  
-- **Steg-för-steg:**
-  1. Öppna applikationen.
-  2. Navigera till "Skapa ny bana".
-  3. Verifiera att en tom karta visas i editorn.  
+- **Beskrivning:** Testfall för att verifiera att användaren kan skapa en ny bana och använda alla relaterade funktioner.  
+- **Deltestfall:**  
+  - **KR1.1:** Verifiera att användaren kan börja med en tom karta.  
+  - **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
+  - **KR1.3:** Verifiera att användaren kan flytta redan placerade skyltar.  
+  - **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
+  - **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
+  - **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.
 
 #### Deltestfall
 - **KR1.1:** Verifiera att användaren kan börja med en tom karta.  
   - **Steg-för-steg:**
     1. Öppna applikationen.
-    2. Klicka på "Skapa ny bana".
-    3. Kontrollera att kartan är tom.
+    2. Kontrollera att kartan är tom.
 
 - **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
   - **Steg-för-steg:**
-    1. Öppna applikationen och navigera till editorn.
+    1. Öppna applikationen.
     2. Dra en skylt från biblioteket och släpp den på kartan.
     3. Kontrollera att skylten visas på kartan.
 
@@ -75,14 +76,16 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
   - **Steg-för-steg:**
     1. Placera en skylt på kartan.
-    2. Klicka på skylten med vänster och höger musknappar.
-    3. Kontrollera att skylten har roterats korrekt.
+    2. Klicka på skylten för att få upp skyltens verktygsfält.
+    3. Klicka på någon av rotationsknapparna.
+    4. Kontrollera att skylten har roterats korrekt.
 
 - **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
   - **Steg-för-steg:**
     1. Placera en skylt på kartan.
-    2. Klicka på skylten och välj "Ta bort".
-    3. Kontrollera att skylten har tagits bort.
+    2. Klicka på skylten för att få upp skyltens verktygsfält.
+    3. Klicka på "Radera"
+    4. Kontrollera att skylten har tagits bort.
 
 - **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.  
   - **Steg-för-steg:**
@@ -94,21 +97,19 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 
 ### Testfall 2: Spara bana (KR2)
 - **Referens:** KR2  
-- **Indata:** Användaren skapar en bana och sparar den med ett unikt namn.  
-- **Utdata:** Banan sparas i databasen och visas i listan över sparade banor.  
-- **Steg-för-steg:**
-  1. Skapa en ny bana med minst tre skyltar.
-  2. Klicka på "Save map".
-  3. Ange ett unikt namn och bekräfta.
-  4. Verifiera att banan visas i listan över sparade banor på User-sidan. 
+- **Beskrivning:** Testfall för att verifiera att användaren kan spara en bana och att sparad data hanteras korrekt.  
+- **Deltestfall:**  
+  - **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
+  - **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
+  - **KR2.3:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
 
 #### Deltestfall
 - **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
   - **Steg-för-steg:**
     1. Skapa en ny bana.
-    2. Klicka på "Save map".
-    3. Ange ett namn för banan och bekräfta.
-    4. Kontrollera att namnet sparas korrekt genom att titta på User-sidan.
+    2. Klicka på knappen med en diskettikon.
+    3. Ange ett namn för banan i dialogrutan som dyker upp och bekräfta.
+    4. Kontrollera att namnet sparas korrekt genom att navigera till biblioteket.
 
 - **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
   - **Steg-för-steg:**
@@ -119,49 +120,42 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
   - **Steg-för-steg:**
     1. Skapa en ny bana med flera skyltar.
     2. Spara banan.
-    3. Navigera till User-sidan
-    4. Öppna banan igen och kontrollera att layout och metadata är intakta.
+    3. Navigera till biblioteket
+    4. Öppna banan igen genom att klicka på "Ladda" och kontrollera att layout och metadata är intakta.
 
 ---
 
 ### Testfall 3: Exportera bana som PDF (KR3)
 - **Referens:** KR3  
-- **Indata:** Användaren exporterar en sparad bana som PDF.  
-- **Utdata:** En PDF-fil genereras med en visuell representation av banan och en tabell med skyltar.  
-- **Steg-för-steg:**
-  1. Öppna en sparad bana.
-  2. Klicka på "Exportera som PDF".
-  3. Verifiera att PDF-filen innehåller banan och en tabell med skyltar.  
+- **Beskrivning:** Testfall för att verifiera att användaren kan exportera en bana som en PDF-fil med korrekt innehåll.  
+- **Deltestfall:**  
+  - **KR3.1:** Verifiera att PDF-filen innehåller en visuell representation av banan.  
+  - **KR3.2:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
 
 #### Deltestfall
 - **KR3.1:** Verifiera att PDF-filen innehåller en visuell representation av banan.  
   - **Steg-för-steg:**
-    1. Exportera en bana som PDF.
-    2. Öppna PDF-filen.
-    3. Kontrollera att banans visuella representation finns i PDF-filen.
+    1. Exportera en bana som du har öppen i editorn genom att klicka på knappen med en PDF-symbol.
+    2. Kontrollera att webbläsaren laddar ner en pdf-fil.
+    3. Öppna filen.
+    4. Kontrollera att banans visuella representation finns i PDF-filen.
 
 - **KR3.2:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
   - **Steg-för-steg:**
-    1. Exportera en bana som PDF.
-    2. Öppna PDF-filen.
-    3. Kontrollera att en tabell med skyltarnas nummer och detaljer finns i PDF-filen.
-
-- **KR3.3:** Verifiera att användaren kan ladda ner PDF-filen till sin enhet.  
-  - **Steg-för-steg:**
-    1. Klicka på "Exportera som PDF".
-    2. Kontrollera att PDF-filen laddas ner till enheten.
-    3. Öppna PDF-filen och verifiera dess innehåll.
+    1. Exportera en bana som du har öppen i editorn genom att klicka på knappen med en PDF-symbol.
+    2. Kontrollera att webbläsaren laddar ner en pdf-fil.
+    3. Öppna filen.
+    4. Kontrollera att en tabell med skyltarnas ordningsnummer och skyltnummer finns i PDF-filen.
 
 ---
 
 ### Testfall 4: Responsivt gränssnitt (KR4)
 - **Referens:** KR4  
-- **Indata:** Användaren öppnar applikationen på olika enheter (mobil, surfplatta, dator).  
-- **Utdata:** Gränssnittet anpassar sig till enhetens skärmstorlek.  
-- **Steg-för-steg:**
-  1. Öppna applikationen på en mobiltelefon.
-  2. Verifiera att gränssnittet är mobilvänligt.
-  3. Upprepa på en surfplatta och dator.  
+- **Beskrivning:** Testfall för att verifiera att applikationens gränssnitt är responsivt och fungerar på olika enheter.  
+- **Deltestfall:**  
+  - **KR4.1:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
+  - **KR4.2:** Verifiera att alla funktioner är tillgängliga på både mobil och dator.  
+  - **KR4.3:** Verifiera att systemet använder en mobilvänlig navigationsmeny. 
 
 #### Deltestfall
 - **KR4.1:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
@@ -185,13 +179,16 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 
 ### Testfall 5: Autentisering av användare (KR5)
 - **Referens:** KR5  
-- **Indata:** Användaren försöker logga in med korrekta och felaktiga uppgifter.  
-- **Utdata:** Inloggning lyckas med korrekta uppgifter och misslyckas med felaktiga.  
+- **Beskrivning:** Testfall för att verifiera att användaren kan autentisera sig korrekt i systemet.  
+- **Deltestfall:**  
+  - **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
+  - **KR5.2:** Verifiera att systemet validerar inloggningsuppgifter.  
+  - **KR5.3:** Verifiera att användaren kan logga ut från applikationen.
 
 #### Deltestfall
 - **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
   - **Steg-för-steg:**
-    1. Navigera till registreringssidan.
+    1. Navigera till registreringssidan genom att klicka på "Registrera" i högst upp på sidan.
     2. Ange ett användarnamn och lösenord.
     3. Klicka på "Registrera" och verifiera att kontot skapas.
 
@@ -210,8 +207,11 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 
 ### Testfall 6: Installation av PWA (KR6)
 - **Referens:** KR6  
-- **Indata:** Användaren installerar applikationen som en PWA.  
-- **Utdata:** Applikationen installeras och fungerar offline.  
+- **Beskrivning:** Testfall för att verifiera att applikationen kan installeras som en PWA och fungera offline.  
+- **Deltestfall:**  
+  - **KR6.1:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
+  - **KR6.2:** Verifiera att applikationen kan installeras på användarens enhet.  
+  - **KR6.3:** Verifiera att applikationen fungerar offline efter installation. 
 
 #### Deltestfall
 - **KR6.1:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
