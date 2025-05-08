@@ -42,6 +42,10 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 ## Testverktyg
 - **Manuell testning:** Utförs enligt steg-för-steg-beskrivningar i denna testplan.
 
+## URL
+- [Rallybana.se](https://rallybana.se)
+
+
 ## Testfall
 
 ### Testfall 1: Skapa ny bana (KR1)
@@ -90,8 +94,9 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.  
   - **Steg-för-steg:**
     1. Placera flera skyltar på kartan.
-    2. Använd numreringsverktyget för att numrera skyltarna.
-    3. Kontrollera att skyltarna är numrerade i rätt ordning.
+    2. Använd numreringsverktyget genom att klicka på den rosa knappen märkt "[#]" för att numrera skyltarna.
+    3. Följ instruktionerna och numrera alla skyltar som inte hör till kategorin "Special" (dessa ska inte ha nummer).
+    4. Kontrollera att skyltarna är numrerade i rätt ordning.
 
 ---
 
