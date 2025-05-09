@@ -1,0 +1,29 @@
+**Sprint backlog 5 (v19)**
+- KR3(3.2) - Den exporterade PDF-en förses med en lista över kartans skyltar i tabellformat.
+- KR2(2.3) - En sparad bana som öppnas igen i editorn ska kunna sparas om.
+
+**Analys av föregående iteration.**
+Eftersom mycket tid gick åt till pipeline hanns inga fler HTTP-verb implementeras. Punkten får ligga kvar för utförande i denna sprint.
+
+
+#### Tidsrapport
+
+
+
+
+| Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
+|----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
+| Läs information och planering v7                   |                       |                                   | 2           |            |
+| Läs kapitel x i kurslitteraturen, sammanfatta      |                       |                                   | 2           |            |
+| Vidareutveckla gitlab pipeline med lint/teststeg   |                       |                                   | 5           |            |
+| Vidareutveckla PDF-export. Tabell på PDF.          |                       |                                   | 4           |            |
+| Implementera gränssnitt kopplade till spara/läsa från DB.|                 | 2.2 - 2.3 klara                   | 4           |            |
+| Implementera fler HTTP-verb mot databas            |                       |                                   | 6           |            |
+| Implementera autentisering och användarsida        |                       |                                   | 8           |            |
+| Skapa sprint backlog för nästa iteration           |                       |                                   | 2           |            |
+| Grupparbete                                        |                       |                                   | 3           |            |
+| Standupmöte med grupp och examinator               |                       |                                   | 2           |            |
+|                                                    |                       |                                   |             |            |
+|                                                    |                       | Summa                             | 40          |            |
+|                                                    |                       | Tid sedan föregående iteration    | 241.5       | 232.5      |       
+|                                                    |                       | Tid totalt i projektet            |             |            |
