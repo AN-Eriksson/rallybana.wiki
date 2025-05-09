@@ -15,7 +15,7 @@
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Läs information och planering v6                   |                       |                                   | 2           |             |
 | Läs kapitel 22, 24 i kurslitteraturen, sammanfatta|                        |                                   | 6           |            |
-| Gå igenom CI/CD och skapa pipeline                 |                       |                                   | 10           |            |
+| Gå igenom CI/CD och skapa pipeline                 |                       |                                   | 10           | 12            |
 | Implementera features för användargränssnitt enl. plan|                    | 1.1 - 1.4 klara                   | 5           |            |
 | Implementera gränssnitt kopplade till spara/läsa från DB.|                 | 2.2 - 2.3 klara                   |  4           |           |
 | Implementera fler HTTP-verb mot databas            |                       |                                   | 6           |            |

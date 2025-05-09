@@ -68,7 +68,8 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
   - **Steg-för-steg:**
     1. Öppna applikationen.
-    2. Dra en skylt från biblioteket och släpp den på kartan.
+    2. Expandera något av skyltbiblioteken genom att klicka på en av de gröna knapparna längst ned på sidan.
+    3. Välj en skylt, dra sedan skylten och släpp den på kartan.
     3. Kontrollera att skylten visas på kartan.
 
 - **KR1.3:** Verifiera att användaren kan flytta redan placerade skyltar.  
