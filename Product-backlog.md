@@ -23,10 +23,10 @@
 | KR4.1    | Anpassa till skärmstorlekar   | Kvalitetskrav    | Påbörjat     | Låg       | KR4       | [Test4.1]               | Som användare vill jag att gränssnittet anpassar sig till olika skärmar.    |
 | KR4.2    | Funktioner på alla enheter    | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.2]               | Som användare vill jag att alla funktioner är tillgängliga på alla enheter. |
 | KR4.3    | Mobilvänlig navigering        | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.3]               | Som användare vill jag att systemet använder en mobilvänlig navigationsmeny.|
-| KR5      | Autentisering av användare    | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test5.1] - [Test5.3]   | Som användare vill jag kunna logga in och ut från applikationen.            |
-| KR5.1    | Registrera konto              | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.1]               | Som användare vill jag kunna registrera ett konto med användarnamn och lösenord. |
-| KR5.2    | Validera inloggning           | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.2]               | Som användare vill jag att systemet validerar mina inloggningsuppgifter.    |
-| KR5.3    | Logga ut                      | Projektkrav      | Ej påbörjat  | Låg       | KR5       | [Test5.3]               | Som användare vill jag kunna logga ut från applikationen.                   |
+| KR5      | Autentisering av användare    | Projektkrav      | Klart        | Medel     | -         | [Test5.1] - [Test5.3]   | Som användare vill jag kunna logga in och ut från applikationen.            |
+| KR5.1    | Registrera konto              | Projektkrav      | Klart        | Medel     | KR5       | [Test5.1]               | Som användare vill jag kunna registrera ett konto med användarnamn och lösenord. |
+| KR5.2    | Validera inloggning           | Projektkrav      | Klart        | Medel     | KR5       | [Test5.2]               | Som användare vill jag att systemet validerar mina inloggningsuppgifter.    |
+| KR5.3    | Logga ut                      | Projektkrav      | Klart        | Medel     | KR5       | [Test5.3]               | Som användare vill jag kunna logga ut från applikationen.                   |
 | KR6      | Installation av PWA           | Projektkrav      | Ej påbörjat  | Låg       | -         | [Test6.1] - [Test6.3]   | Som användare vill jag kunna installera applikationen som en PWA.           |
 | KR6.1    | Visa installationsprompt      | Projektkrav      | Ej påbörjat  | Låg       | KR6       | [Test6.1]               | Som användare vill jag att webbläsaren visar en installationsprompt för PWA.|
 | KR6.2    | Installera applikationen      | Projektkrav      | Ej påbörjat  | Låg       | KR6       | [Test6.2]               | Som användare vill jag att applikationen kan installeras på min enhet.      |

@@ -89,7 +89,7 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
   - **Steg-för-steg:**
     1. Placera en skylt på kartan.
     2. Klicka på skylten för att få upp skyltens verktygsfält.
-    3. Klicka på "Radera"
+    3. Klicka på "X"
     4. Kontrollera att skylten har tagits bort.
 
 - **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.  
@@ -120,13 +120,13 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 - **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
   - **Steg-för-steg:**
     1. Skapa en ny bana och försök spara den med ett namn som redan används.
-    2. Kontrollera att systemet visar ett felmeddelande om att namnet inte är unikt.
+    2. Kontrollera att systemet visar ett felmeddelande om att namnet inte är unikt, och användaren erbjuds möjligheten att skriva över den befintliga banan.
 
 - **KR2.3:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
   - **Steg-för-steg:**
     1. Skapa en ny bana med flera skyltar.
     2. Spara banan.
-    3. Navigera till biblioteket
+    3. Navigera till biblioteket.
     4. Öppna banan igen genom att klicka på "Ladda" och kontrollera att layout och metadata är intakta.
 
 ---
@@ -194,9 +194,9 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 #### Deltestfall
 - **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
   - **Steg-för-steg:**
-    1. Navigera till registreringssidan genom att klicka på "Registrera" i högst upp på sidan.
-    2. Ange ett användarnamn och lösenord.
-    3. Klicka på "Registrera" och verifiera att kontot skapas.
+    1. Navigera till registreringssidan genom att klicka på "Skapa konto" i högst upp på sidan.
+    2. Fyll i de efterfrågade uppgifterna.
+    3. Klicka på "Skapa konto" och verifiera att kontot skapas.
 
 - **KR5.2:** Verifiera att systemet validerar inloggningsuppgifter.  
   - **Steg-för-steg:**

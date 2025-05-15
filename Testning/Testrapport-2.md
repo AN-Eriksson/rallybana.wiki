@@ -6,7 +6,7 @@
 2025-05-01
 
 ## Systemversion
-Version 1.0.0
+Version 2.0.0
 
 ## Referens till testplan
 Testplan för krav i **Product-backlog.md**
