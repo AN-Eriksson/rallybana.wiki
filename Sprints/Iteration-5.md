@@ -1,4 +1,4 @@
-**Sprint backlog 4 (v18)**
+**Sprint backlog 5 (v19)**
 - KR1(1.5 - 1.6): Skapa ny bana - fortsatt arbete med användargränssnitt.
 - KR2(2.1): Användaren ska ges möjlighet att döpa banan.
 

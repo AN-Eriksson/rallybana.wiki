@@ -1,0 +1,31 @@
+**Sprint backlog 7 (v21)**
+- Slutför QA (Quality assurance) - Testa applikationen grundligt enligt testspecifikation och dokumentera buggar och saknad funktionalitet noga.
+- Se över dokumentationen i stort för att se till att allt finns med inför leverans.
+- Refaktorera koden.
+- KR3(3.2)
+
+**Analys av föregående iteration.**
+Mycket tid lades på att lära mig om automatisk testning och hur den kan implementeras i pipeline. Ett automatiskt test är nu tillagt.
+Authentisering av användare implementerat med hjälp av en kortlivad JWT-access token och en långlivad refresh token.
+
+Implementation av den planerade funktionen, - KR3(3.2 - skylttabell på pdf), hanns inte med.
+
+#### Tidsrapport
+
+
+
+
+| Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
+|----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
+| Läs information och planering v8                   |                       |                                   | 1           |            |
+| Läs kapitel x i kurslitteraturen, sammanfatta      |                       |                                   | 0           |            |
+| Skapa sprint backlog för nästa iteration           |                       |                                   | 2           |            |
+| Grupparbete                                        |                       |                                   | 3           |            |
+| Standupmöte med grupp och examinator               |                       |                                   | 2           |            |
+| QA - grundlig testning enl. spec.                  |                       |                                   | 8           |             |
+| Refaktorering                                      |                       |                                   | 8           |             |
+| Dokumentationsöversyn                              |                       |                                   | 8           |             |
+| Vidareutveckla PDF-export. Tabell på PDF.          | KR3.2                 |                                   | 8           |           |
+|                                                    |                       | Summa                             | 40          |           |
+|                                                    |                       | Tid sedan föregående iteration    |             |           |       
+|                                                    |                       | Tid totalt i projektet            |             |             |
