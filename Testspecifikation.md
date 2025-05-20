@@ -206,6 +206,6 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 1. **Prioritering:** Testa riskfyllda delar först, enligt risklistans prioordning.
 2. **Manuell testning:** Utförs för alla funktioner enligt steg-för-steg-beskrivningar.
 3. **Automatisk testning:** Utförs automatiskt i Gitlab pipeline.
-4. **Dokumentation:** Alla testresultat dokumeteras i filen testrapport.
+4. **Dokumentation:** Alla testresultat dokumenteras i filen testrapport.
 
 ---
