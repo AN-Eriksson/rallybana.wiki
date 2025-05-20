@@ -16,9 +16,9 @@
 | KR2.2    | Validera unikt namn           | Funktionellt     | Klart        | Hög       | KR2       | [Test2.2]               | Som användare vill jag att systemet validerar att namnet är unikt.          |
 | KR2.3    | Spara layout och metadata     | Funktionellt     | Klart        | Hög       | KR2       | [Test2.3]               | Som användare vill jag att banans layout och metadata sparas i databasen.   |
 | KR2.3    | Hämta karta från databasen    | Funktionellt     | Klart        | Hög       | KR2       | [Test2.4]               | Som användare vill jag att banans layout och metadata hämtas från databasen |
-| KR3      | Exportera bana som PDF        | Funktionellt     | Påbörjat     | Medel     | KR2       | [Test3.1] - [Test3.3]   | Som användare vill jag kunna exportera en bana som en PDF-fil.              |
-| KR3.1    | Generera visuell PDF          | Funktionellt     | Påbörjat     | Medel     | KR3       | [Test3.1]               | Som användare vill jag att PDF-filen innehåller en visuell representation.  |
-| KR3.2    | Tabell med skyltar i PDF      | Funktionellt     | Ej påbörjat  | Medel     | KR3       | [Test3.2]               | Som användare vill jag att PDF-filen innehåller en tabell med skyltar.      |
+| KR3      | Exportera bana som PDF        | Funktionellt     | Klart        | Medel     | KR2       | [Test3.1] - [Test3.3]   | Som användare vill jag kunna exportera en bana som en PDF-fil.              |
+| KR3.1    | Generera visuell PDF          | Funktionellt     | Klart        | Medel     | KR3       | [Test3.1]               | Som användare vill jag att PDF-filen innehåller en visuell representation.  |
+| KR3.2    | Tabell med skyltar i PDF      | Funktionellt     | Klart        | Medel     | KR3       | [Test3.2]               | Som användare vill jag att PDF-filen innehåller en tabell med skyltar.      |
 | KR4      | Responsivt gränssnitt         | Kvalitetskrav    | Påbörjat     | Låg       | -         | [Test4.1] - [Test4.3]   | Som användare vill jag att applikationen fungerar på både dator och mobil.  |
 | KR4.1    | Anpassa till skärmstorlekar   | Kvalitetskrav    | Påbörjat     | Låg       | KR4       | [Test4.1]               | Som användare vill jag att gränssnittet anpassar sig till olika skärmar.    |
 | KR4.2    | Funktioner på alla enheter    | Kvalitetskrav    | Ej påbörjat  | Låg       | KR4       | [Test4.2]               | Som användare vill jag att alla funktioner är tillgängliga på alla enheter. |
