@@ -3,8 +3,8 @@
 Denna testplan beskriver hur applikationen testas för att säkerställa att kraven i **Product-backlog.md** uppfylls.
 
 ## Testverktyg
-- **Manuell testning:** Utförs enligt steg-för-steg-beskrivningar i denna testplan.
-- **Automatisk testning:** Uförs i pipeline vid git push mot mainbranchen. Testerna måste vara godkända för driftsättning.
+- **Manuell testning:** Utförs enligt steg-för-steg-beskrivningar i denna testspecifikation.
+- **Automatisk testning:** Testramverket Jest används för de automatiska tester som är definierade i denna testspecifikation.
 
 ## URL
 - [Rallybana.se](https://rallybana.se)
@@ -211,10 +211,11 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 **Testfil:** `/__tests___/errorUtils.test.js`  
 **Testdata:** Mockade svar med olika HTTP-statuskoder (400, 401, 404, 500 ...).  
 **Steg-för-steg:**  
-1. Kör `docker compose -f compose.dev.yaml run --rm banbyggaren npm test§
-2. Testet skickar mockade svar till `/public/js/errorUtils.js`
+1. Kör `docker compose -f compose.dev.yaml run --rm banbyggaren npm test` för att starta applikationens Docker-containrar och köra testet i containern.
+2. Testet skickar mockade svar till `/public/js/errorUtils.js`.
 3. Testet kontrollerar att rätt felmeddelande returneras för varje kod. 
- 
+4. Resultat visas i terminalen.
+
 **Förväntat resultat:**  
 Varje HTTP-statuskod ger rätt och användarvänligt felmeddelande.  
 **Kommentar:**  
