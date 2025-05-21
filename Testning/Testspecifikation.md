@@ -1,117 +1,211 @@
->Testspecifikationen visar hur testningen ska gå till och hur testning genomförs.
->
->Några angreppssätt för testning är:
->
->* Testfall skrivs med hjälp av kraven. Testar så att systemet har den förväntade funktionaliteten ofta hittar man även svagheter i kraven när denna typ av testfall skrivs.
->* Negativ testning – Använder “olämplig indata” och testar förväntade felmeddelanden. Testar det man inte ska kunna göra i systemet även detta ger ofta upphov till förbättrade och nya krav (till exempel krav för felhantering)
->* Automatiserad testning, kod skrivs som testar den kod som finns i systemet automatiskt. Testar att funktionerna i koden fungerar som tänkt. Finns även “robotar” som testar automatiskt via användargränssnittet till exempel selenium.s
->* Explorativ testning, testaren använder systemet och loggar vad hen gör, om något oväntat dyker upp kan sedan ett testfall skapas med hjälp av loggen. Kan också ge en lista med förbättringspunkter och inte bara buggar.
->* Stresstestning, systemet testas under extrema förhållanden (till exempel väldigt mycket data, väldigt många användare, väldigt lite minne etc.) för att se hur systemet reagerar under dessa omständigheter. Avslöjar ofta problem som kan vara svåra att hitta annars.
->* Användartester – slutanvändare får använda systemet för att utföra sina tänkta uppgifter. Problem och kommentarer som uppkommer tas till vara. Kan används för att utvärdera användarvänlighet eller att jämföra olika tillvägagångssätt (A/B – testning). I detta projekt kan användartester göras så enkelt som att låta en eller flera kamrater använda systemet.
->
->## Testning i projektet
->
->I detta projekt kommer du i första hand att skapa manuella tester, men även sträva efter att sätta upp en testmiljö där du kan utföra automatiserad testning i form av enhetstestning och integreringstester. Du får själv undersöka vad det finns för verktyg kring testning för just den plattform du jobbar för. Oftast finns det färdiga testramverk som hjälper dig med detta så som Jest för JavaScript, https://youtu.be/ajiAl5UNzBU.
->
->Tänk också på att utforma din kod så att den blir testbar. Se till att varje funktion/funktion/modul/metod gör en sak som är enkel att skriva tester till. Naturligtvis är det svårt att testa hela applikationen med dessa automatiska tester eller att du inte kan/klarar sätta upp en automatiserad testningsmiljö för din plattform. Då kan användartester utformas som du på ett noggrannare sätt måste beskriva i dokumentationen (se nedan).
->
->Testspecifikationen bör innehålla __en testplan__ där testverktyg och din strategi för hur applikationen testas gås igenom. __Kort sagt hur en oberoende testare kan genomföra testerna som hör till applikationen.__ Vilka tester finns, vilka delar testar de, vilka tester är eventuellt automatiserade, hur kör man igång dessa tester, vilka tester är manuella, hur går dessa tester till (steg-för-steg), när är de gjorda, o.s.v. Vilka delar av applikationen är eventuellt inte testad.
->
->Förutom en testplan __ska testspecifikationen innehålla en beskrivning de testsviter som finns__ och hur dessa är kopplade till de krav som finns på applikationen samt var i projektet man kan hitta dessa. Varje testsvit består av flera testfall (test cases) för att täcka upp olika möjligheter i koden.
->
->* Testsvit - Inloggning till systemet
-> * Testfall 1 - inloggning med korrekta uppgifter
-> * Testfall 2 - Inloggning med felaktigt användarnamn
-> * Testfall 3 - Inloggning med felaktigt lösenord
-> * ...
->
->Använder du automatiserad testning med hjälp av testramverk (så som Jest för JavaScript) dokumenteras testfallen med själva testkoden (ge dem bra beskrivningar som tydligt visar vad testningen går ut på). Gör du användartester ska varje testfall dokumenteras i testspecifikationen med följande information:
->
->* Referens till vilket eller vilka krav som testas
->* Indata specifikation, d.v.s. vilken indata skall användas
->* Utdata specifikation, d.v.s. vilken utdata förväntas
->* Steg för steg beskrivning hur testfallet genomförs (har man ett användningsfall så har man redan detta.)
->
->__Målet är att en oberoende testare skall kunna genomföra och avgöra om avgöra om testet är lyckat eller inte.__ Glöm inte heller att testning inte enbart är ett mekaniskt arbete, försök att vara kreativa med dina testfall och hitta kluriga situationer som du inte tänkt på.
->
->Testning över lag är ett svårt område och det kan alltid finnas buggar i ett system. Ett tecken på att du inte testar bra är att du inte hittar några buggar. __Arbeta kontinuerligt med testningen, prioritera testning av riskfyllda delar och vänta inte med testning till slutet! Glöm inte heller att använda din projektgrupp där ni hela tiden kan testa varandras applikationer och på så sätt hitta buggar.__
+# Testplan
 
-# Exempel på testplan och testspecifikation
+Denna testplan beskriver hur applikationen testas för att säkerställa att kraven i **Product-backlog.md** uppfylls.
 
-## Målbeskrivning
+## Testverktyg
+- **Manuell testning:** Utförs enligt steg-för-steg-beskrivningar i denna testplan.
+- **Automatisk testning:** Uförs i pipeline vid git push mot mainbranchen. Testerna måste vara godkända för driftsättning.
 
-Målet med detta dokument är att skapa överblick över testningen i projektet och sedan dokumentera de enskilda manuella testerna.
+## URL
+- [Rallybana.se](https://rallybana.se)
 
-## Vad kommer testas och hur?
+## Testfall
 
-Här kommer fokus vara på manuella testfall för de delar som är implementerade (UC1). Vi väntar med att skriva tester för delar som ej ännu har kod (UC2).
+### Testfall 1: Skapa ny bana (KR1)
+- **Referens:** KR1  
+- **Beskrivning:** Testfall för att verifiera att användaren kan skapa en ny bana och använda alla relaterade funktioner.  
+- **Deltestfall:**  
+  - **KR1.1:** Verifiera att användaren kan börja med en tom karta.  
+  - **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
+  - **KR1.3:** Verifiera att användaren kan flytta redan placerade skyltar.  
+  - **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
+  - **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
+  - **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.
 
-Vi kommer även skriva automatiska enhetstester för [NameDAL](https://github.com/dntoll/1dv600/blob/master/Greeter/src/Greetings/NameDAL.java)-methods in the class [NameDALTest](https://github.com/dntoll/1dv600/blob/master/Greeter/tests/Greetings/NameDALTest.java)
-Varje metod får minst två testfall.
+#### Deltestfall
+- **KR1.1:** Verifiera att användaren kan börja med en tom karta.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen.
+    2. Kontrollera att kartan är tom.
 
-## Manuell testning
+- **KR1.2:** Verifiera att användaren kan dra och släppa skyltar från ett bibliotek till kartan.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen.
+    2. Expandera något av skyltbiblioteken genom att klicka på en av de gröna knapparna längst ned på sidan.
+    3. Välj en skylt, dra sedan skylten och släpp den på kartan.
+    3. Kontrollera att skylten visas på kartan.
 
-Matris för att visa vilka krav som täcks av vilka manuella testfall.
+- **KR1.3:** Verifiera att användaren kan flytta redan placerade skyltar.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Klicka och dra skylten till en ny position.
+    3. Kontrollera att skylten har flyttats.
 
-| Test      | UC1 | UC2  |
-| --------- |:----:| :---:|
-| TC1.1     | OK | 0    |
-| TC1.2     | OK | 0    |
-| COVERAGE & SUCCESS   | OK    | 0    |
+- **KR1.4:** Verifiera att användaren kan rotera skyltar på kartan.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Klicka på skylten för att få upp skyltens verktygsfält.
+    3. Klicka på någon av rotationsknapparna.
+    4. Kontrollera att skylten har roterats korrekt.
 
->👉 __Tips!__ Observera att UC1 här har två tester medan UC2 inte har något test. Vissa tester kan sträcka sig över flera krav.
+- **KR1.5:** Verifiera att användaren kan ta bort skyltar från kartan.  
+  - **Steg-för-steg:**
+    1. Placera en skylt på kartan.
+    2. Klicka på skylten för att få upp skyltens verktygsfält.
+    3. Klicka på "X"
+    4. Kontrollera att skylten har tagits bort.
 
-### TC1.1 Store name successful
+- **KR1.6:** Verifiera att användaren kan numrera skyltarna i ordning.  
+  - **Steg-för-steg:**
+    1. Placera flera skyltar på kartan.
+    2. Använd numreringsverktyget genom att klicka på den rosa knappen märkt "[#]" för att numrera skyltarna.
+    3. Följ instruktionerna och numrera alla skyltar som inte hör till kategorin "Special" (dessa ska inte ha nummer).
+    4. Kontrollera att skyltarna är numrerade i rätt ordning.
 
->👉 __Tips!__ TC1.1 betyder Use case 1 testfall 1. Genom att testfallens kod blir knuten till vilket testfall de testar får vi spårbarhet och kan till exempel ta bort onödiga test om ett testfall tas bort. Vi har både ett kort namn TC1.1 och ett fullständigt namn med mer innehåll "TC1.1 Store name successful"
+---
 
-Use case: UC1 Store a Name
+### Testfall 2: Spara bana (KR2)
+- **Referens:** KR2  
+- **Beskrivning:** Testfall för att verifiera att användaren kan spara en bana och att sparad data hanteras korrekt.  
+- **Deltestfall:**  
+  - **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
+  - **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
+  - **KR2.3:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
 
-Scenario: Store name successful
+#### Deltestfall
+- **KR2.1:** Verifiera att användaren kan ge banan ett namn innan den sparas.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana.
+    2. Klicka på knappen med en diskettikon.
+    3. Ange ett namn för banan i dialogrutan som dyker upp och bekräfta.
+    4. Kontrollera att namnet sparas korrekt genom att navigera till biblioteket genom att klicka på "Banor".
 
-![Scenario](http://yuml.me/567ad1fe.png)
+- **KR2.2:** Verifiera att systemet validerar att namnet är unikt.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana och försök spara den med ett namn som redan används.
+    2. Kontrollera att systemet visar ett felmeddelande om att namnet inte är unikt, och användaren erbjuds möjligheten att skriva över den befintliga banan.
 
->👉 __Tips!__ Genom att visa vilka delar av testfallet som täcks av ett visst scenario så blir det tydligt hur man tänkt uppnå ”coverage” av scenariot.
+- **KR2.3:** Verifiera att banans layout och metadata sparas korrekt i databasen.  
+  - **Steg-för-steg:**
+    1. Skapa en ny bana med flera skyltar.
+    2. Spara banan.
+    3. Navigera till biblioteket genom att klicka på "Banor".
+    4. Öppna banan igen genom att klicka på "Ladda" och kontrollera att layout och metadata är intakta.
 
-The main scenario of UC1 is tested where a user stores their name successfully.
+---
 
-Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if it's there.
+### Testfall 3: Exportera bana som PDF (KR3)
+- **Referens:** KR3  
+- **Beskrivning:** Testfall för att verifiera att användaren kan exportera en bana som en PDF-fil med korrekt innehåll.  
+- **Deltestfall:**  
+  - **KR3.1:** Verifiera att PDF-filen innehåller en visuell representation av banan.  
+  - **KR3.2:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
 
->👉 __Tips!__ Förkrav kan vara steg i annat testfall så om två testfall delar flera steg så kan man ha dem separat och säga Precondition: TC1.0. Det ska normalt vara villkor som måste vara uppfyllda för att stegen skall kunna utföras.
+#### Deltestfall
+- **KR3.1:** Verifiera att PDF-filen innehåller en visuell representation av banan.  
+  - **Steg-för-steg:**
+    1. Exportera en bana som du har öppen i editorn genom att klicka på knappen med en PDF-symbol.
+    2. Kontrollera att webbläsaren laddar ner en pdf-fil.
+    3. Öppna filen.
+    4. Kontrollera att banans visuella representation finns i PDF-filen.
 
-#### Test steps
+- **KR3.2:** Verifiera att PDF-filen innehåller en tabell med skyltarnas nummer och detaljer.  
+  - **Steg-för-steg:**
+    1. Exportera en bana som du har öppen i editorn genom att klicka på knappen med en PDF-symbol.
+    2. Kontrollera att webbläsaren laddar ner en pdf-fil.
+    3. Öppna filen.
+    4. Kontrollera att en tabell med skyltarnas ordningsnummer och skyltnummer finns i PDF-filen.
 
-* Start the app
-* System shows "Fill in a username:"
-* Enter the name "Johnny" and press enter
+---
 
->👉 __Tips!__ Notera att vi inte skriver "Enter a name" utan "Johnny" genom att vara specifik blir vi tydliga och det blir lättare att repetera testfallet samt att automatisera det.
+### Testfall 4: Responsivt gränssnitt (KR4)
+- **Referens:** KR4  
+- **Beskrivning:** Testfall för att verifiera att applikationens gränssnitt är responsivt och fungerar på olika enheter.  
+- **Deltestfall:**  
+  - **KR4.1:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
+  - **KR4.2:** Verifiera att alla funktioner är tillgängliga på både mobil och dator.  
+  - **KR4.3:** Verifiera att systemet använder en mobilvänlig navigationsmeny. 
 
-### Expected
+#### Deltestfall
+- **KR4.1:** Verifiera att gränssnittet anpassar sig till olika skärmstorlekar.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen på en mobiltelefon.
+    2. Kontrollera att gränssnittet anpassar sig till skärmstorleken.
 
-* The system should show the text "Name Johnny Stored"
+- **KR4.2:** Verifiera att alla funktioner är tillgängliga på både mobil och dator.  
+  - **Steg-för-steg:**
+    1. Testa alla funktioner på en mobiltelefon.
+    2. Upprepa samma tester på en dator.
+    3. Kontrollera att alla funktioner fungerar på båda enheterna.
 
->👉 __Tips!__ Notera även här den specifika utdatan.
+- **KR4.3:** Verifiera att systemet använder en mobilvänlig navigationsmeny.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen på en mobiltelefon.
+    2. Navigera genom menyerna.
+    3. Kontrollera att navigationsmenyn är mobilvänlig.
 
-* Also output from UC2. Not implemented
+---
 
-### TC1.2 Store empty name force reprompt
+### Testfall 5: Autentisering av användare (KR5)
+- **Referens:** KR5  
+- **Beskrivning:** Testfall för att verifiera att användaren kan autentisera sig korrekt i systemet.  
+- **Deltestfall:**  
+  - **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
+  - **KR5.2:** Verifiera att systemet validerar inloggningsuppgifter.  
+  - **KR5.3:** Verifiera att användaren kan logga ut från applikationen.
 
-Use case: UC1 Store a Name
+#### Deltestfall
+- **KR5.1:** Verifiera att användaren kan registrera ett konto med användarnamn och lösenord.  
+  - **Steg-för-steg:**
+    1. Navigera till registreringssidan genom att klicka på "Skapa konto" i högst upp på sidan.
+    2. Fyll i de efterfrågade uppgifterna.
+    3. Klicka på "Skapa konto".
+    4. Verifiera att kontot skapats genom att försöka logga in med dina användaruppgifter.
 
-Scenario: Store empty name force reprompt. The alternate scenario where the user enters an empty username and is forced to enter a new username.
+- **KR5.2:** Verifiera att systemet validerar inloggningsuppgifter.  
+  - **Steg-för-steg:**
+    1. Ange korrekta inloggningsuppgifter och logga in.
+    2. Ange felaktiga inloggningsuppgifter och verifiera att inloggningen misslyckas.
 
-![Scenario](http://yuml.me/ad6e0e55.png)
+- **KR5.3:** Verifiera att användaren kan logga ut från applikationen.  
+  - **Steg-för-steg:**
+    1. Logga in på applikationen.
+    2. Klicka på "Logga ut".
+    3. Kontrollera att användaren loggas ut.
 
-Precondition: There must NOT be a name.txt file in ./Greeter/data, remove it if its there.
+---
 
-#### Test steps
+### Testfall 6: Installation av PWA (KR6)
+- **Referens:** KR6  
+- **Beskrivning:** Testfall för att verifiera att applikationen kan installeras som en PWA och fungera offline.  
+- **Deltestfall:**  
+  - **KR6.1:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
+  - **KR6.2:** Verifiera att applikationen kan installeras på användarens enhet.  
+  - **KR6.3:** Verifiera att applikationen fungerar offline efter installation. 
 
-* Start the app
-* System shows "Fill in a username:"
-* press enter without entering a name
+#### Deltestfall
+- **KR6.1:** Verifiera att webbläsaren visar en installationsprompt för PWA.  
+  - **Steg-för-steg:**
+    1. Öppna applikationen i en webbläsare som stöder PWA.
+    2. Kontrollera att installationsprompten visas.
 
-### Expected
+- **KR6.2:** Verifiera att applikationen kan installeras på användarens enhet.  
+  - **Steg-för-steg:**
+    1. Klicka på "Installera".
+    2. Kontrollera att applikationen installeras som en fristående app.
 
-* The system should show the text "A username must have at least one character, try again"
-* System shows "Fill in a username:" and waits for input
+- **KR6.3:** Verifiera att applikationen fungerar offline efter installation.  
+  - **Steg-för-steg:**
+    1. Installera applikationen som en PWA.
+    2. Stäng av internetanslutningen.
+    3. Öppna applikationen och verifiera att den fungerar offline.
+
+---
+
+## Teststrategi
+1. **Prioritering:** Testa riskfyllda delar först, enligt risklistans prioordning.
+2. **Manuell testning:** Utförs för alla funktioner enligt steg-för-steg-beskrivningar.
+3. **Automatisk testning:** Utförs automatiskt i Gitlab pipeline.
+4. **Dokumentation:** Alla testresultat dokumenteras i filen testrapport.
+
+---
