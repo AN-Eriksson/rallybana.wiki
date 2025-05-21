@@ -27,5 +27,5 @@ Implementation av den planerade funktionen, - KR3(3.2 - skylttabell på pdf), ha
 | Dokumentationsöversyn                              |                       |                                   | 8           |             |
 | Vidareutveckla PDF-export. Tabell på PDF.          | KR3.2                 |                                   | 8           |           |
 |                                                    |                       | Summa                             | 40          |           |
-|                                                    |                       | Tid sedan föregående iteration    |             |           |       
-|                                                    |                       | Tid totalt i projektet            |             |             |
+|                                                    |                       | Tid sedan föregående iteration    | 281.5       | 273.5       |       
+|                                                    |                       | Tid totalt i projektet            | 321.5       |             |

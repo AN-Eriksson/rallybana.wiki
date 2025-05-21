@@ -26,4 +26,4 @@ Eftersom mycket tid gick åt till pipeline hanns inga fler HTTP-verb implementer
 |                                                    |                       |                                   |             |             |
 |                                                    |                       | Summa                             | 40          | 41          |
 |                                                    |                       | Tid sedan föregående iteration    | 241.5       | 232.5       |       
-|                                                    |                       | Tid totalt i projektet            |             |             |
+|                                                    |                       | Tid totalt i projektet            | 281.5       | 273.5       |

@@ -9,7 +9,7 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 ## URL
 - [Rallybana.se](https://rallybana.se)
 
-## Testfall
+## Testfall manuella tester
 
 ### Testfall 1: Skapa ny bana (KR1)
 - **Referens:** KR1  
@@ -201,6 +201,25 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
     3. Öppna applikationen och verifiera att den fungerar offline.
 
 ---
+
+## Testfall automatiska tester
+
+### Testfall A1: Översätt RESTapi:s HTTP-statuskoder till användarvänliga felmeddelanden
+
+**Test-ID:** A1  
+**Syfte:** Verifiera att alla HTTP-statuskoder från REST-API översätts till rätt felmeddelande för användaren.  
+**Testfil:** `/__tests___/errorUtils.test.js`  
+**Testdata:** Mockade svar med olika HTTP-statuskoder (400, 401, 404, 500 ...).  
+**Steg-för-steg:**  
+1. Kör `docker compose -f compose.dev.yaml run --rm banbyggaren npm test§
+2. Testet skickar mockade svar till `/public/js/errorUtils.js`
+3. Testet kontrollerar att rätt felmeddelande returneras för varje kod. 
+ 
+**Förväntat resultat:**  
+Varje HTTP-statuskod ger rätt och användarvänligt felmeddelande.  
+**Kommentar:**  
+Detta test körs automatiskt i Gitlabs pipeline vid merge/push till main-branchen.
+
 
 ## Teststrategi
 1. **Prioritering:** Testa riskfyllda delar först, enligt risklistans prioordning.
