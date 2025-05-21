@@ -2,46 +2,12 @@
 
 Här dokumenteras upptäckta buggar och fel i applikationen.
 
----
-
-<!-- ## Buggrapport-mall
-
-**ID:**  
-**Datum rapporterad:**  
-**Rapporterad av:**  
-**Version:**  
-**Allvarlighetsgrad:** (Låg/Medel/Hög/Kritisk)  
-**Status:** (Öppen/Under arbete/Åtgärdad/Stängd)  
-
-**Beskrivning:**  
-*Kortfattad beskrivning av buggen.*
-
-**Steg för att återskapa:**  
-1.  
-2.  
-3.  
-
-**Förväntat resultat:**  
-*Vad borde ha hänt?*
-
-**Faktiskt resultat:**  
-*Vad hände istället?*
-
-**Skärmdump/bilaga:**  
-*(Valfritt, lägg till bild eller länk)*
-
-**Kommentar:**  
-*(Valfritt, övrig information)*
-
---- -->
-
-
 **ID:** 2025-05-20-01  
 **Datum rapporterad:** 2025-05-20  
 **Rapporterad av:** Andreas Eriksson  
 **Version:** 4.0.0  
 **Allvarlighetsgrad:** Medel  
-**Status:** Öppen  
+**Status:** Stängd (2025-05-21)
 
 **Beskrivning:**  
 Export av PDF är inte möjlig om skyltarna inte numrerats.
@@ -64,6 +30,9 @@ Koden förutsätter att den finns i DOM, men den läggs till i DOM först när m
 **Förslag till lösning:**   
 Funktionen exportMap() som exporterar till PDF inkluderar bara tabellen om den existerar i DOM.
 
+**Stängningskommentar:**   
+Signs-table elementet finns från och med version 5.0.0 alltid med i DOM även innan skyltarna numreras vilket löser problemet.
+
 ---
 
 **ID:** 2025-05-19-01  
@@ -71,7 +40,7 @@ Funktionen exportMap() som exporterar till PDF inkluderar bara tabellen om den e
 **Rapporterad av:** Andreas Eriksson  
 **Version:** 4.0.0  
 **Allvarlighetsgrad:** Medel  
-**Status:** Öppen  
+**Status:** Stängd (2025-05-21) 
 
 **Beskrivning:**  
 Vid numrering av skyltar kan man klicka flera gånger på samma skylt flera gånger. Varje klick ökar skyltens ordningsnummer med ett. Detta orsakar glapp i ordningsföljden.
@@ -93,3 +62,6 @@ Buggen existerar för att det inte finns något i koden som hindrar att en skylt
 
 **Förslag till lösning:**   
 Vid klick kontrollera först om skylten redan har ett ordningsnummer.
+
+**Stängningskommentar:**   
+Föreslagen lösning implementerad från och med version 5.0.0.
