@@ -65,3 +65,38 @@ Vid klick kontrollera först om skylten redan har ett ordningsnummer.
 
 **Stängningskommentar:**   
 Föreslagen lösning implementerad från och med version 5.0.0.
+
+---
+
+**ID:** 2025-05-22-01  
+**Datum rapporterad:** 2025-05-22  
+**Rapporterad av:** Andreas Eriksson  
+**Version:** 5.0.0  
+**Allvarlighetsgrad:** Medel  
+**Status:** Stängd (2025-05-22) 
+
+**Beskrivning:** 
+När användaren är i numreringsläget och lägger till en ny skylt är den nya skylten inte möjlig att numrera utan att starta om numreringsläget.
+
+**Steg för att återskapa:**  
+1. Skapa en bana med flera skyltar.  
+2. Klicka på numreringsverktyget.
+3. Numrera minst en skylt, men inte alla.
+4. Drag in en ny skylt från biblioteket och placera på kartan.
+5. Klicka på den nya skylten och observera att den inte får något ordningsnummer.
+
+**Förväntat resultat:**  
+När numreringsläget är aktivt ska det inte gå att lägga till skyltar.
+
+**Faktiskt resultat:**  
+Det går att lägga till skyltar, men dessa nya skyltar kan inte numreras.
+
+**Kommentar:**  
+Buggen existerar för att de nya skyltarna inte existerade när eventlyssnare skapades.
+
+**Förslag till lösning:**   
+Förhindra att nya skyltar läggs till när numreringsläget är aktivt.
+
+**Stängningskommentar:**   
+Föreslagen lösning implementerad som en hotfix till version 5.
+Numreringsläget har kompletterats med flashmeddelanden som informerar användaren om något gått fel och varför, och gör det tydligare om numreringsläget är aktivt eller ej.
