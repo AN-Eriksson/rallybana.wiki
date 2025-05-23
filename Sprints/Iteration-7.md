@@ -20,12 +20,12 @@ Implementation av den planerade funktionen, - KR3(3.2 - skylttabell på pdf), ha
 | Läs information och planering v8                   |                       |                                   | 1           | 1           |
 | Läs kapitel x i kurslitteraturen, sammanfatta      |                       |                                   | 0           | 0           |
 | Skapa sprint backlog för nästa iteration           |                       |                                   | 2           | 2           |
-| Grupparbete                                        |                       |                                   | 3           |            |
+| Grupparbete                                        |                       |                                   | 3           | 3           |
 | Standupmöte med grupp och examinator               |                       |                                   | 2           | 1           |
 | QA - grundlig testning enl. spec.                  |                       |                                   | 8           | 8            |
 | Refaktorering                                      |                       |                                   | 8           | 10            |
 | Dokumentationsöversyn                              |                       |                                   | 8           | 6            |
 | Vidareutveckla PDF-export. Tabell på PDF.          | KR3.2                 |                                   | 8           | 10           |
-|                                                    |                       | Summa                             | 40          |           |
+|                                                    |                       | Summa                             | 40          | 41         |
 |                                                    |                       | Tid sedan föregående iteration    | 281.5       | 273.5       |       
-|                                                    |                       | Tid totalt i projektet            | 321.5       |             |
+|                                                    |                       | Tid totalt i projektet            | 321.5       | 314.5            |

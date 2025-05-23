@@ -27,5 +27,5 @@
 | Refaktorering                                      |                       |                                   | 4           |             |
 | Dokumentationsöversyn                              |                       |                                   | 5           |             |
 |                                                    |                       | Summa                             | 40          |           |
-|                                                    |                       | Tid sedan föregående iteration    | 321.5       |        |       
+|                                                    |                       | Tid sedan föregående iteration    | 321.5       | 314.5      |       
 |                                                    |                       | Tid totalt i projektet            |        |             |
