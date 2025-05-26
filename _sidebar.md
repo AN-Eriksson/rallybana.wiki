@@ -6,7 +6,6 @@
 - [Projektvision](Dokument-Projektvision)
 - [Arkitektur och systemdesgin](Dokument-Arkitektur)
 - [Kravspecifikation/Product backlog](Dokument-Product-backlog)
-- [Projektplan](Dokument-Projektplan) 
 - [Risklista](Dokument-Risklista)
 - [Ordlista](Dokument-Ordlista)
 

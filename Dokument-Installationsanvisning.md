@@ -28,5 +28,5 @@
 
 För att köra de automatiska Jest-testerna inuti Docker-containern:
 ```
-docker compose -f compose.dev.yaml run --rm banbyggaren npm test
+docker compose -f compose.dev.yaml run --rm rallybana npm test
 ```
