@@ -1,8 +1,7 @@
-Projektets källkod finns i nedanstående repositorie på Gitlab.
+Projektets källkod finns både på skolans GitLab och på GitHub.
 
-[Källkod i repositorie på Gitlab](https://gitlab.lnu.se/1dv613/student/ae225ak/projects/banbyggaren)
-
-
+[Källkod i repositorie på GitLab](https://gitlab.lnu.se/1dv613/student/ae225ak/projects/banbyggaren)
+[Källkod i repositorie på GitHub](https://github.com/AN-Eriksson/rallybana)
 
 <!-- Den kanske viktigaste och definitivt mest detaljerade dokumentationen av systemet sker i källkodsform. Här ingår självklart också den testkod du skrivit. Källkoden representerar det sista steget innan systemet kan översättas till ett binärt format av en kompilator eller interpretator. För att kunna vidareutveckla ett system ställs höga krav på kvalité i källkoden, beroende på språk och teknik finns olika saker att tänka på men generella regler är:
 

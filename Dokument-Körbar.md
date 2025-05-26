@@ -1,3 +1,5 @@
-Applikationen är driftsatt på skolans CSCloudmaskin och finns tillgänglig på webadressen nedan.
+Applikationen är driftsatt på både DigitalOcean och skolans CSCloud och finns tillgänglig på webadresserna nedan.
 
-[Rallybana.se](https://rallybana.se/)
+[rallybana.se](https://lnu.rallybana.se/)  
+
+[lnu.rallybana.se](https://lnu.rallybana.se/)

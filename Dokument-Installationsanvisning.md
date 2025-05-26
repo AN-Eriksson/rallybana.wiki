@@ -12,7 +12,7 @@
 1. Klona repot:
    ```
    git clone <repo-url>
-   cd banbyggaren
+   cd rallybana
    ```
 
 2. Kopiera `.env.example` till `.env` och fyll i de miljövariabler som krävs (se `.env.example` för detaljer).

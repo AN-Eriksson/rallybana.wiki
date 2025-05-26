@@ -2,7 +2,7 @@
 
 ---
 #### Dokumentation
-- [Post Mortem - Slutrapport](Dokument-Slutrapport)
+- [Slutrapport](Dokument-Slutrapport)
 - [Projektvision](Dokument-Projektvision)
 - [Arkitektur och systemdesgin](Dokument-Arkitektur)
 - [Kravspecifikation/Product backlog](Dokument-Product-backlog)
