@@ -1,7 +1,7 @@
 ### [Startsida](home)
 
 ---
-#### Dokumentation
+### Dokumentation
 - [Slutrapport](Dokument-Slutrapport)
 - [Projektvision](Dokument-Projektvision)
 - [Arkitektur och systemdesgin](Dokument-Arkitektur)
@@ -9,14 +9,14 @@
 - [Risklista](Dokument-Risklista)
 - [Ordlista](Dokument-Ordlista)
 
-#### Testning
+### Testning
 - [Testspecifikation](Testning-Testspecifikation)
 - [Testrapport 1](Testning-Testrapport-1)
 - [Testrapport 2](Testning-Testrapport-2)
 - [Testrapport 3](Testning-Testrapport-3)
 - [Testrapport 4](Testning-Testrapport-4)
 
-#### Sprint Backlogs
+### Sprint Backlogs
 - [Iteration 0](Sprints-Iteration-0)
 - [Iteration 1](Sprints-Iteration-1)
 - [Iteration 2](Sprints-Iteration-2)
@@ -34,3 +34,4 @@
 - [Installationsanvisning](Dokument-Installationsanvisning)
 - [Demonstrationsfilm](Dokument-Demonstrationsfilm)
 - [Buggrapport](Dokument-Buggrapport)
+- [Licens](Dokument-Licens)
