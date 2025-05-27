@@ -1,13 +1,14 @@
 ###
 
-- Detta är instruktioner för att installera, starta och testa applikationen lokalt genom att applikationens Docker-container, inkl. den tillhörande MongoDB-containern, startas.
+- Detta är instruktioner för att installera, starta och testa applikationen lokalt.  
+Följ stegen nedan för att klona projektet från GitHub och bygga och starta containrarna för applikationen och den tillhörande MongoDB-databasen.
 
 ### Förutsättningar
 
 - [Docker](https://www.docker.com/get-started)
 - [Docker Compose](https://docs.docker.com/compose/)
 
-### Installation
+### Installation (utveckling)
 
 1. Klona repot:
    ```
@@ -22,7 +23,7 @@
    docker compose -f compose.dev.yaml up --build -d
    ```
 
-4. Applikationen kommer att vara tillgänglig på [http://localhost:5001](http://localhost:5001).
+4. Applikationen kommer att vara tillgänglig på [http://localhost:APP_PORT](http://localhost:APP_PORT).
 
 ### Köra tester
 

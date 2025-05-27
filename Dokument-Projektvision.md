@@ -1,12 +1,12 @@
 
-# Banbyggaren
+# Rallybana
  
 |              |                                          |
 |--------------|------------------------------------------|
 | Namn         | Andreas Eriksson                                 |
 | Användarnamn | ae225ak                                  |
 | Studieform   | Distans                     |
-| Projektnamn  | Banbyggaren                            |
+| Projektnamn  | Rallybana                            |
 | Tekniker     | Nginx, Node.js, Express.js, MongoDB, HTML, Tailwind CSS, PWA |
 
 ## Bakgrund och problembeskrivning
