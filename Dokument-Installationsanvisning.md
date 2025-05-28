@@ -1,4 +1,4 @@
-###
+## Installationsanvisning
 
 - Detta är instruktioner för att installera, starta och testa applikationen lokalt.  
 Följ stegen nedan för att klona projektet från GitHub och bygga och starta containrarna för applikationen och den tillhörande MongoDB-databasen.
@@ -23,7 +23,7 @@ Följ stegen nedan för att klona projektet från GitHub och bygga och starta co
    docker compose -f compose.dev.yaml up --build -d
    ```
 
-4. Applikationen kommer att vara tillgänglig på [http://localhost:APP_PORT](http://localhost:APP_PORT).
+4. Applikationen kommer att vara tillgänglig på [http://localhost:APP_PORT](http://localhost:APP_PORT), där APP_PORT är den port som sätts i .env-filen.
 
 ### Köra tester
 

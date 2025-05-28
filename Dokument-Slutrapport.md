@@ -25,11 +25,10 @@ Applikationen är redo för bredare användartester och är därför publikt til
 
 Samtidigt är tanken att projektet ska fortgå utanför kursens regi med utveckling av i första hand de krav som inte hanns med under kursens gång (KR4, KR6) för framtida leveranser.
 
-En funktion för att rapportera buggar och föreslå förbättringar direkt via hemsidan ska tas fram.
+En knapp som informerar användare om hur de kommer i kontakt med utvecklaren för att rapportera buggar och önska ny funktionalitet har lagts till.
 
 ## Teststatus
 Alla tester för implementationer av krav KR1, KR2, KR3 och KR5 är godkända. Se [Kravspecifikation/Product backlog](Dokument-Product-backlog) och [Testspecifikation](Testning-Testspecifikation).   
 
-De buggar som hittats vid testning under kursens gång finns beskrivna i [Buggrapport](Dokument-Buggrapport).  
-
+De buggar som hittats vid testning under kursens gång finns beskrivna i [Buggrapport](Dokument-Buggrapport).   
 Buggar som upptäcks framöver kommer läggas upp som issues på projektets GitHub-sida och hanteras därifrån.

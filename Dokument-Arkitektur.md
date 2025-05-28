@@ -2,7 +2,7 @@
 Denna applikation är uppbyggd enligt en klassisk klient–server-arkitektur med tydlig separation mellan frontend och backend.
 
 ### Frontend
-Klientsidan är byggd med HTML, CSS (med Tailwind), och JavaScript. Användargränssnittet är komponentbaserat och använder web components, till exempel <rally-map> och <signs-table>, för att kapsla in funktionalitet och utseende. All interaktion sker i webbläsaren, där användaren kan skapa, redigera och exportera rallybanor. Kommunikation med backend sker via HTTP-anrop (REST API).
+Klientsidan är byggd med HTML, CSS (med Tailwind), och JavaScript. Användargränssnittet är komponentbaserat och använder web components, till exempel `<rally-map>`, `<rally-sign>` och `<signs-table>`, för att kapsla in funktionalitet och utseende. All interaktion sker i webbläsaren, där användaren kan skapa, redigera och exportera rallybanor. Kommunikation med backend sker via HTTP-anrop (REST API).
 
 ### Backend
 Serversidan är byggd med Node.js och Express. Backend ansvarar för autentisering, hantering av användare och lagring av banor. Databasen är kopplad via Mongoose och MongoDB, där all data om användare och banor sparas. Backend exponerar ett REST API som frontend använder för att hämta och spara data.

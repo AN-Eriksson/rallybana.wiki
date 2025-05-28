@@ -1,6 +1,6 @@
 [MIT-licensen](https://opensource.org/license/mit)
 
-Copyright (c) 2025 till tidens ände.
+Copyright (c) 2025 till tidens ände.   
 Andreas Eriksson
 
 Härmed beviljas tillstånd, utan kostnad, till alla som erhåller en kopia

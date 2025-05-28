@@ -26,7 +26,7 @@
 - **Konsekvens:**  5
 - **Prioritet:**   1
 - **Bevakningsstrategi:** Testa och spika databasstrategi och schema tidigt i projektet.
-- **Konsekvensstrategi:** Databasfunktionen är vital, men en fallbacklösning skulle kunna vara att spara data i webbläsaren (localStorage)
+- **Konsekvensstrategi:** Databasfunktionen är vital, men en fallbacklösning skulle kunna vara att spara data i webbläsaren (localStorage).
 - **Sannolikhetsstrategi:** Undersök vilka etablerade bibliotek som kan vara användbara.
 
 ---
