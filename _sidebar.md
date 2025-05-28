@@ -32,6 +32,7 @@
 - [Källkod](Dokument-Källkod)
 - [Körbar version av applikationen](Dokument-Körbar)
 - [Installationsanvisning](Dokument-Installationsanvisning)
+- [Skärmbilder](Dokument-Skärmbilder)
 - [Demonstrationsfilm](Dokument-Demonstrationsfilm)
 - [Buggrapport](Dokument-Buggrapport)
 - [Licens](Dokument-Licens)
