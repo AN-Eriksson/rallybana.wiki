@@ -4,7 +4,7 @@
 ### Dokumentation
 - [Slutrapport](Dokument-Slutrapport)
 - [Projektvision](Dokument-Projektvision)
-- [Arkitektur och systemdesgin](Dokument-Arkitektur)
+- [Arkitektur och systemdesign](Dokument-Arkitektur)
 - [Kravspecifikation/Product backlog](Dokument-Product-backlog)
 - [Risklista](Dokument-Risklista)
 - [Ordlista](Dokument-Ordlista)

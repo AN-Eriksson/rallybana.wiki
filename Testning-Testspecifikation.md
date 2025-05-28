@@ -217,10 +217,34 @@ Denna testplan beskriver hur applikationen testas för att säkerställa att kra
 4. Resultat visas i terminalen.
 
 **Förväntat resultat:**  
-Varje HTTP-statuskod ger rätt och användarvänligt felmeddelande.  
+ - Varje HTTP-statuskod ger rätt och användarvänligt felmeddelande.  
+ 
 **Kommentar:**  
 Detta test körs automatiskt i Gitlabs pipeline vid merge/push till main-branchen.
 
+---
+
+### Testfall A2: Kontrollera ägarskap av bana vid åtkomst eller modifiering
+
+**Test-ID:** A2  
+**Syfte:** Verifiera att middleware-funktionen `checkOwnership` endast tillåter åtkomst eller modifiering av en bana om användaren är dess ägare.  
+**Testfil:** `/src/middleware/checkOwnership.js`  
+**Testdata:** Mockade request- och user-objekt med olika ägare.  
+**Steg-för-steg:**  
+1. Kör `docker compose -f compose.dev.yaml run --rm banbyggaren npm test` för att starta applikationens Docker-containrar och köra testet i containern.
+2. Testet anropar `checkOwnership` med olika kombinationer av användare och ägare.
+3. Testet kontrollerar att `next()` anropas utan argument om användaren är ägare.
+4. Testet kontrollerar att `next()` anropas med ett felobjekt (status 403) om användaren inte är ägare.
+5. Testet kontrollerar att `next()` anropas med ett felobjekt om ett undantag kastas.
+6. Resultat visas i terminalen.
+
+**Förväntat resultat:**
+- Om användaren är ägare anropas `next()` utan argument.  
+- Om användaren inte är ägare anropas `next()` med ett felobjekt med status 403.  
+- Om ett undantag kastas anropas `next()` med ett felobjekt.
+
+**Kommentar:**  
+Detta test körs automatiskt i Gitlabs pipeline vid merge/push till main-branchen.
 
 ## Teststrategi
 1. **Prioritering:** Testa riskfyllda delar först, enligt risklistans prioordning.
