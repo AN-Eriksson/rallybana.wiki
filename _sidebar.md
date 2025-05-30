@@ -26,7 +26,6 @@
 - [Iteration 6](Sprints-Iteration-6)
 - [Iteration 7](Sprints-Iteration-7)
 - [Iteration 8](Sprints-Iteration-8)
-- [Iteration 9](Sprints-Iteration-9)
 
 ### Applikationen
 - [Källkod](Dokument-Källkod)
