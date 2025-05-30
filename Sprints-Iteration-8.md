@@ -17,15 +17,14 @@
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Läs information och planering v9                   |                       |                                   | 3           |            |
-| Skapa sprint backlog för nästa iteration           |                       |                                   | 2           |            |
-| Grupparbete                                        |                       |                                   | 3           |            |
-| Flytt av projektet till Github                     |                       |                                   | 8           |            |
-| Dokumentera projektets status för överlämning      |                       |                                   | 5           |            |
-| Driftsättning på DigitalOcean                      |                       |                                   | 8           |            |
-| Standupmöte med grupp och examinator               |                       |                                   | 2           |            |
-| Refaktorering                                      |                       |                                   | 4           |             |
-| Dokumentationsöversyn                              |                       |                                   | 5           |             |
-|                                                    |                       | Summa                             | 40          |           |
-|                                                    |                       | Tid sedan föregående iteration    | 321.5       | 314.5      |       
-|                                                    |                       | Tid totalt i projektet            |        |             |
+| Läs information och planering v9                   |                       |                                   | 3           |  3          |
+| Grupparbete                                        |                       |                                   | 3           |  3          |
+| Flytt av projektet till Github                     |                       |                                   | 8           |  5          |
+| Dokumentera projektets status för överlämning      |                       |                                   | 5           |  8          |
+| Driftsättning på DigitalOcean                      |                       |                                   | 8           |  8          |
+| Standupmöte med grupp och examinator               |                       |                                   | 2           |  1          |
+| Refaktorering                                      |                       |                                   | 4           |  5          |
+| Dokumentationsöversyn                              |                       |                                   | 5           |  6          |
+|                                                    |                       | Summa                             | 40          |  39         |
+|                                                    |                       | Tid sedan föregående iteration    | 321.5       | 314.5       |       
+|                                                    |                       | Tid totalt i projektet            | 361.5       | 353.5       |
